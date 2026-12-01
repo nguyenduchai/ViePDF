@@ -55,7 +55,7 @@ Mọi thứ chạy trên máy: không mạng, không tài khoản, không gửi 
 | 📑 | **Nhiều tab** | Mỗi tài liệu một tab trong một cửa sổ; kéo-thả đổi thứ tự; mở từ Finder vào tab mới, chống mở trùng |
 | ↩️ | **Mở lại phiên trước** | Mở app là có lại các tab và trang đang đọc, kể cả sau khi đóng cửa sổ hay app bị tắt đột ngột; trang chủ “Tiếp tục đọc”; Tệp › Mở gần đây |
 | 📖 | **Đọc thoải mái** | Một trang, hai trang, lưới trang; thanh bên Trang / Mục lục / Chú thích; thu phóng; chế độ đêm |
-| 🔎 | **Tìm kiếm** | Tìm trong tài liệu, đánh dấu kết quả ngay trên trang |
+| 🔎 | **Tìm kiếm** | Danh sách kết quả theo trang; chuyển qua từng kết quả, kết quả đang chọn được tô ngay trên trang |
 | ✏️ | **Chú thích** | Đánh dấu đoạn văn, ghi chú, chữ, vẽ tay, hình chữ nhật, hình tròn, chèn ảnh; chọn, di chuyển, hoàn tác/làm lại |
 | ✍️ | **Chữ ký** | Lưu mẫu chữ ký vẽ tay và đặt lên trang |
 | ⬛ | **Che thông tin** | Che đen vùng chọn hoặc mọi kết quả tìm; bản chia sẻ được raster hóa để không còn chữ bên dưới |
@@ -74,8 +74,9 @@ Mọi thứ chạy trên máy: không mạng, không tài khoản, không gửi 
 | <kbd>⌘</kbd> <kbd>S</kbd> | Lưu | <kbd>⌘</kbd> <kbd>+</kbd> / <kbd>−</kbd> / <kbd>0</kbd> | Phóng to / thu nhỏ / kích thước thật |
 | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>E</kbd> | Xuất bản sao | <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>S</kbd> | Hiện thanh bên |
 | <kbd>⌘</kbd> <kbd>P</kbd> | In | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>I</kbd> | Bảng thuộc tính |
-| <kbd>⌘</kbd> <kbd>Z</kbd> | Hoàn tác | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>N</kbd> | Chế độ đêm |
+| <kbd>⌘</kbd> <kbd>Z</kbd> / <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>Z</kbd> | Hoàn tác / làm lại | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>N</kbd> | Chế độ đêm |
 | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>D</kbd> | Vẽ tay | <kbd>⌘</kbd> <kbd>R</kbd> | Xoay trang sang phải |
+| <kbd>⌘</kbd> <kbd>1</kbd> … <kbd>9</kbd> | Chuyển tới tab 1–9 | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>1</kbd> … <kbd>5</kbd> | Đổi tác vụ (Đọc, Chú thích, Trang…) |
 
 Danh sách đầy đủ: **Trợ giúp → Phím tắt ViePDF** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>/</kbd>).
 
