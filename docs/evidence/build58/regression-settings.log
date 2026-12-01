@@ -1,0 +1,63 @@
+PASS: Registering new defaults preserves existing preferences
+PASS: Migration preserves Vietnamese UI; PDFs always open as tabs
+PASS: Session and tool memory have explicit defaults
+PASS: Reset affects only app-owned preferences
+PASS: Valid stroke width is accepted
+PASS: Out-of-range stroke width uses a safe default
+PASS: Invalid font size type uses a safe default
+PASS: Stroke color roundtrips without losing channels
+PASS: Malformed stroke color has a valid fallback
+PASS: English choice resolves English interface labels
+PASS: Language override is confined to the application's preferences
+PASS: Vietnamese choice retains original labels
+PASS: Follow System removes only the app's language override
+PASS: Unsupported language values have a deterministic fallback
+PASS: Missing translations preserve the original label
+PASS: Follow System chooses the first supported preferred language
+PASS: Preferred English is respected even after an unsupported language
+PASS: Unsupported system languages fall back to English
+PASS: English catalog loads in the functional test target
+PASS: Settings and PDF tools use the same catalog
+PASS: Interpolated message preserves its argument
+PASS: Percent formatting is preserved
+PASS: All six settings categories localize
+PASS: UI language never changes OCR recognition languages
+PASS: Switching interface language preserves the OCR preference
+PASS: Initial PDFKit notifications cannot overwrite a pending restored page
+PASS: Normal page notifications resume after initial positioning
+PASS: Duplicate native registrations cannot create extra restored windows
+PASS: Session snapshot preserves independent windows and tab counts
+PASS: Session snapshot preserves tab order, active tab and reading pages
+PASS: Restored security bookmark resolves the correct Unicode filename
+PASS: Changing language preserves document identity, selection and page
+PASS: Restoration merges every saved window into one window's tabs
+PASS: While the restoring window is open, no other window restores the tabs again
+PASS: Quit with no open window keeps the tabs of the closed window
+PASS: After the window closes, the next window restores its tabs
+PASS: Tab changes are saved without waiting for Quit, so a crash keeps the latest tabs
+PASS: Disabling restoration removes the previous session snapshot
+PASS: Corrupt session state does not crash or open arbitrary files
+PASS: Finder files open as tabs of the window: one existing, two new, duplicates ignored
+PASS: Cold Finder opening uses the first window
+PASS: A new Finder file opens in the active window
+PASS: New OCR models use the configured recognition language
+PASS: New document models use the configured drawing defaults
+PASS: New text objects use the configured font size
+PASS: Changing defaults never restyles existing objects
+PASS: Selecting a tool persists its stable identifier
+PASS: Enabled tool memory preserves drawing across pages
+PASS: Disabled tool memory returns to text selection on page changes
+PASS: Returning to annotations restores the last drawing tool
+PASS: Encrypted session fixture is created
+PASS: Restoring an encrypted document still requires its password
+PASS: Locked documents retain their pending reading page in session snapshots
+PASS: Session records contain no password or document content fields
+PASS: Wrong password does not discard the saved reading position
+PASS: Unlock restores the saved page and clears the entered password
+PASS: Ask-every-time mode does not remember an export folder
+PASS: Recent-folder mode stores a security-scoped directory bookmark
+PASS: The output panel starts in the remembered export directory
+PASS: A malformed export bookmark is ignored safely
+PASS: Settings and language workflows preserve source PDF bytes
+TOTAL 61; PASS 61; FAIL 0
+Evidence: /tmp/viopdf-settings-qa.GBVDtx

@@ -1,0 +1,15 @@
+PASS [R01] Expected build version
+PASS [R02] Deep strict code signature
+PASS [R03] App Sandbox enabled
+PASS [R04] Printing permitted in signed sandbox
+PASS [R05] User-selected PDF access
+PASS [R06] Export access in Downloads
+PASS [R07] Release does not permit debugger attachment
+PASS [R08] Hardened runtime enabled
+PASS [R09] Expected Apple Silicon binary
+PASS [R10] Application display name and bundle name
+PASS [R11] Stable bundle identity preserves existing sandbox and preferences
+PASS [R12] Application bundle and executable use the new brand
+PASS [R13] No Shortcut actions ship (feature removed in build 56)
+PASS [R14] No bundled PDFium engine (feature removed in build 56)
+TOTAL 14; PASS 14; FAIL 0

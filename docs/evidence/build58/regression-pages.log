@@ -1,0 +1,71 @@
+PASS [PG01] Range syntax expands to correct zero-based pages
+PASS [PG02] Explicit source order and Unicode dash are preserved
+PASS [PG03] Invalid range rejects: 
+PASS [PG04] Invalid range rejects: 0
+PASS [PG05] Invalid range rejects: 6
+PASS [PG06] Invalid range rejects: 3-1
+PASS [PG07] Invalid range rejects: 1,
+PASS [PG08] Invalid range rejects: a
+PASS [PG09] Invalid range rejects: 1-2-3
+PASS [PG10] Invalid range rejects: -1
+PASS [PG11] Duplicate pages reject within a part
+PASS [PG12] Split each page creates exactly five single-page groups
+PASS [PG13] Chunk split keeps the final short part
+PASS [PG14] Very large chunk size remains bounded and does not overflow
+PASS [PG15] Zero pages-per-file rejects
+PASS [PG16] Excessive split file count rejects before allocation
+PASS [PG17] Custom split supports independent noncontiguous parts
+PASS [PG18] Selected-page extraction follows document order
+PASS [PG19] Empty selected-page plan rejects
+PASS [PG20] In-place page insertion invalidates page count observation for the sidebar
+PASS [PG21] Undo invalidates page count observation without replacing the document
+PASS [PG22] Redo invalidates page count observation without replacing the document
+PASS [PG23] Split publishes readable PDFs with expected part counts
+PASS [PG24] Split preserves searchable vector text and page order
+PASS [PG25] Split preserves page rotation
+PASS [PG26] Split keeps text annotation editable
+PASS [PG27] Split retains legacy object opacity metadata
+PASS [PG28] Split preserves form field values
+PASS [PG29] Split does not reparent or remove source pages
+PASS [PG30] Repeated split creates a unique folder without overwriting results
+PASS [PG31] Split leaves source PDF bytes unchanged
+PASS [PG32] Cancelling split removes staging and publishes no partial results
+PASS [PG33] Invalid later split group writes no partial files
+PASS [PG34] Invalid export destination is reported and preserved
+PASS [PG35] PDF insertion prepares requested pages in explicit order
+PASS [PG36] Imported PDF pages retain editable annotations
+PASS [PG37] Locked source PDF requires a correct password
+PASS [PG38] Correct source password enables page insertion
+PASS [PG39] Inserted PDF pages appear immediately at the chosen position
+PASS [PG40] Middle insertion preserves original page identity and relative order
+PASS [PG41] One undo removes the whole insertion and restores focus
+PASS [PG42] Redo restores the imported pages and multi-selection
+PASS [PG43] Inserted annotations remain editable after save and reopen
+PASS [PG44] PDF insertion works at boundary index 0
+PASS [PG45] PDF insertion works at boundary index 3
+CoreGraphics PDF has logged an error. Set environment variable "CG_PDF_VERBOSE" to learn more.
+PASS [PG46] Corrupt PDF insertion fails without changing document or undo history
+PASS [PG47] Image-sized PDF preserves image aspect ratio
+2026-12-01 19:48:13.388 pages-qa[44643:643549] Drawing a PDFPage when its PDFDocument is nil is unsupported.
+PASS [PG48] Image pixels render in the correct left-to-right order
+PASS [PG49] EXIF rotation is applied before sizing the PDF page
+PASS [PG50] EXIF-rotated JPEG renders with the correct top-to-bottom orientation
+PASS [PG51] A4 portrait fits the image inside a white page with margins
+PASS [PG52] A4 landscape produces the expected page orientation
+PASS [PG53] Transparent PNG is composited onto white instead of black
+PASS [PG54] Native decoder imports Pattern.tiff
+PASS [PG55] Native decoder imports Pattern.bmp
+PASS [PG56] Native decoder imports Pattern.heic
+PASS [PG57] Non-finite image margin rejects
+PASS [PG58] Multiple images become separate pages in the chosen order
+PASS [PG59] Image insertion is one undoable action
+PASS [PG60] Redo restores image page geometry without rereading image files
+PASS [PG61] Image pages retain their content after save and reopen
+PASS [PG62] A bad later image prevents the entire insertion
+PASS [PG63] Cancel during image preparation inserts no partial pages
+PASS [PG64] Concurrent document edits reject stale page insertion while keeping the edit
+PASS [PG65] Opening another document cancels insertion into the previous session
+PASS [PG66] ViewModel split leaves the source and undo history unchanged
+PASS [PG67] Insertion and password handling leave the source PDF bytes unchanged
+TOTAL 67; PASS 67; FAIL 0
+Fixtures: /tmp/viopdf-pages.356CZP

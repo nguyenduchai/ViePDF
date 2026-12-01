@@ -1,0 +1,2695 @@
+{
+  "AXTitle": "ViePDF",
+  "children": [
+    {
+      "AXIdentifier": "workspace-AppWindow-1",
+      "AXPosition": "<AXValue 0x1058075c0> {value = x:544.000000 y:62.000000 type = kAXValueCGPointType}",
+      "AXSize": "<AXValue 0x1058075c0> {value = w:900.000000 h:652.000000 type = kAXValueCGSizeType}",
+      "AXTitle": "02 Hồ sơ B.pdf – Trang 1 / 10 · Bản gốc · chỉ đọc",
+      "children": [
+        {
+          "AXPosition": "<AXValue 0x105810700> {value = x:544.000000 y:62.000000 type = kAXValueCGPointType}",
+          "AXSize": "<AXValue 0x105810700> {value = w:900.000000 h:652.000000 type = kAXValueCGSizeType}",
+          "children": [
+            {
+              "AXPosition": "<AXValue 0x1058075c0> {value = x:544.000000 y:62.000000 type = kAXValueCGPointType}",
+              "AXSize": "<AXValue 0x1058075c0> {value = w:900.000000 h:652.000000 type = kAXValueCGSizeType}",
+              "children": [
+                {
+                  "AXPosition": "<AXValue 0x1058103c0> {value = x:544.000000 y:62.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x1058103c0> {value = w:900.000000 h:652.000000 type = kAXValueCGSizeType}",
+                  "children": [
+                    {
+                      "AXDescription": "Các tab PDF",
+                      "AXEnabled": "1",
+                      "AXPosition": "<AXValue 0x105813de0> {value = x:544.000000 y:62.000000 type = kAXValueCGPointType}",
+                      "AXSize": "<AXValue 0x105813de0> {value = w:900.000000 h:80.000000 type = kAXValueCGSizeType}",
+                      "children": [
+                        {
+                          "AXDescription": "01 Hồ sơ A.pdf",
+                          "AXEnabled": "1",
+                          "AXPosition": "<AXValue 0x105813de0> {value = x:544.000000 y:114.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x105813de0> {value = w:435.000000 h:28.000000 type = kAXValueCGSizeType}",
+                          "index": 6,
+                          "role": "AXButton"
+                        },
+                        {
+                          "AXDescription": "02 Hồ sơ B.pdf",
+                          "AXEnabled": "1",
+                          "AXPosition": "<AXValue 0x105813de0> {value = x:979.000000 y:114.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x105813de0> {value = w:435.000000 h:28.000000 type = kAXValueCGSizeType}",
+                          "index": 7,
+                          "role": "AXButton"
+                        },
+                        {
+                          "AXDescription": "Đóng 02 Hồ sơ B.pdf",
+                          "AXEnabled": "1",
+                          "AXIdentifier": "xmark",
+                          "AXPosition": "<AXValue 0x1058139c0> {value = x:985.000000 y:119.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x1058139c0> {value = w:18.000000 h:18.000000 type = kAXValueCGSizeType}",
+                          "index": 8,
+                          "role": "AXButton"
+                        },
+                        {
+                          "AXDescription": "Tab mới",
+                          "AXEnabled": "1",
+                          "AXIdentifier": "plus",
+                          "AXPosition": "<AXValue 0x1058139c0> {value = x:1424.000000 y:123.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x1058139c0> {value = w:10.500000 h:10.500000 type = kAXValueCGSizeType}",
+                          "index": 9,
+                          "role": "AXButton"
+                        }
+                      ],
+                      "index": 5,
+                      "role": "AXGroup"
+                    },
+                    {
+                      "AXPosition": "<AXValue 0x105813ac0> {value = x:544.000000 y:142.000000 type = kAXValueCGPointType}",
+                      "AXSize": "<AXValue 0x105813ac0> {value = w:900.000000 h:572.000000 type = kAXValueCGSizeType}",
+                      "children": [
+                        {
+                          "AXPosition": "<AXValue 0x1058139c0> {value = x:544.000000 y:142.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x1058139c0> {value = w:196.000000 h:572.000000 type = kAXValueCGSizeType}",
+                          "children": [
+                            {
+                              "AXDescription": "Nội dung thanh bên",
+                              "AXEnabled": "1",
+                              "AXPosition": "<AXValue 0x105813de0> {value = x:601.500000 y:150.000000 type = kAXValueCGPointType}",
+                              "AXSize": "<AXValue 0x105813de0> {value = w:81.000000 h:24.000000 type = kAXValueCGSizeType}",
+                              "AXValue": "<AXUIElement 0x7830c459b0> {pid=44815}",
+                              "children": [
+                                {
+                                  "AXDescription": "Trang",
+                                  "AXEnabled": "1",
+                                  "AXIdentifier": "rectangle.stack",
+                                  "AXPosition": "<AXValue 0x1058103c0> {value = x:601.500000 y:150.000000 type = kAXValueCGPointType}",
+                                  "AXSize": "<AXValue 0x1058103c0> {value = w:27.000000 h:24.000000 type = kAXValueCGSizeType}",
+                                  "AXValue": "1",
+                                  "index": 13,
+                                  "role": "AXRadioButton"
+                                },
+                                {
+                                  "AXDescription": "Mục lục",
+                                  "AXEnabled": "1",
+                                  "AXIdentifier": "list.bullet",
+                                  "AXPosition": "<AXValue 0x1058103c0> {value = x:628.500000 y:150.000000 type = kAXValueCGPointType}",
+                                  "AXSize": "<AXValue 0x1058103c0> {value = w:27.000000 h:24.000000 type = kAXValueCGSizeType}",
+                                  "AXValue": "0",
+                                  "index": 14,
+                                  "role": "AXRadioButton"
+                                },
+                                {
+                                  "AXDescription": "Chú thích",
+                                  "AXEnabled": "1",
+                                  "AXIdentifier": "text.bubble",
+                                  "AXPosition": "<AXValue 0x1058103c0> {value = x:655.500000 y:150.000000 type = kAXValueCGPointType}",
+                                  "AXSize": "<AXValue 0x1058103c0> {value = w:27.000000 h:24.000000 type = kAXValueCGSizeType}",
+                                  "AXValue": "0",
+                                  "index": 15,
+                                  "role": "AXRadioButton"
+                                }
+                              ],
+                              "index": 12,
+                              "role": "AXRadioGroup"
+                            },
+                            {
+                              "AXPosition": "<AXValue 0x7830cc0000> {value = x:544.000000 y:183.000000 type = kAXValueCGPointType}",
+                              "AXSize": "<AXValue 0x7830cc0000> {value = w:196.000000 h:531.000000 type = kAXValueCGSizeType}",
+                              "children": [
+                                {
+                                  "AXEnabled": "1",
+                                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:559.000000 y:198.000000 type = kAXValueCGPointType}",
+                                  "AXSize": "<AXValue 0x7830cc0030> {value = w:149.000000 h:1232.250000 type = kAXValueCGSizeType}",
+                                  "children": [
+                                    {
+                                      "AXDescription": "Trang 1",
+                                      "AXEnabled": "1",
+                                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:559.000000 y:198.000000 type = kAXValueCGPointType}",
+                                      "AXSize": "<AXValue 0x7830cc0030> {value = w:149.000000 h:231.250000 type = kAXValueCGSizeType}",
+                                      "index": 18,
+                                      "role": "AXButton"
+                                    },
+                                    {
+                                      "AXDescription": "Trang 2",
+                                      "AXEnabled": "1",
+                                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:559.500000 y:449.000000 type = kAXValueCGPointType}",
+                                      "AXSize": "<AXValue 0x7830cc0030> {value = w:148.000000 h:230.500000 type = kAXValueCGSizeType}",
+                                      "index": 19,
+                                      "role": "AXButton"
+                                    },
+                                    {
+                                      "AXDescription": "Trang 3",
+                                      "AXEnabled": "1",
+                                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:559.500000 y:699.000000 type = kAXValueCGPointType}",
+                                      "AXSize": "<AXValue 0x7830cc0030> {value = w:148.000000 h:230.750000 type = kAXValueCGSizeType}",
+                                      "index": 20,
+                                      "role": "AXButton"
+                                    },
+                                    {
+                                      "AXDescription": "Trang 4",
+                                      "AXEnabled": "1",
+                                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:559.500000 y:949.500000 type = kAXValueCGPointType}",
+                                      "AXSize": "<AXValue 0x7830cc0030> {value = w:148.000000 h:230.500000 type = kAXValueCGSizeType}",
+                                      "index": 21,
+                                      "role": "AXButton"
+                                    },
+                                    {
+                                      "AXDescription": "Trang 5",
+                                      "AXEnabled": "1",
+                                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:559.500000 y:1199.500000 type = kAXValueCGPointType}",
+                                      "AXSize": "<AXValue 0x7830cc0030> {value = w:148.000000 h:230.750000 type = kAXValueCGSizeType}",
+                                      "index": 22,
+                                      "role": "AXButton"
+                                    }
+                                  ],
+                                  "index": 17,
+                                  "role": "AXOpaqueProviderGroup"
+                                },
+                                {
+                                  "AXEnabled": "1",
+                                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:722.000000 y:182.000000 type = kAXValueCGPointType}",
+                                  "AXSize": "<AXValue 0x7830cc0030> {value = w:19.000000 h:533.000000 type = kAXValueCGSizeType}",
+                                  "AXValue": "0",
+                                  "children": [
+                                    {
+                                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:726.000000 y:186.000000 type = kAXValueCGPointType}",
+                                      "AXSize": "<AXValue 0x7830cc0030> {value = w:11.000000 h:110.500000 type = kAXValueCGSizeType}",
+                                      "AXValue": "0",
+                                      "index": 24,
+                                      "role": "AXValueIndicator"
+                                    },
+                                    {
+                                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:723.000000 y:183.000000 type = kAXValueCGPointType}",
+                                      "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                                      "index": 25,
+                                      "role": "AXButton"
+                                    },
+                                    {
+                                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:723.000000 y:183.000000 type = kAXValueCGPointType}",
+                                      "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                                      "index": 26,
+                                      "role": "AXButton"
+                                    },
+                                    {
+                                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:726.000000 y:297.000000 type = kAXValueCGPointType}",
+                                      "AXSize": "<AXValue 0x7830cc0030> {value = w:11.000000 h:414.000000 type = kAXValueCGSizeType}",
+                                      "index": 27,
+                                      "role": "AXButton"
+                                    },
+                                    {
+                                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:726.000000 y:186.000000 type = kAXValueCGPointType}",
+                                      "AXSize": "<AXValue 0x7830cc0030> {value = w:11.000000 h:0.000000 type = kAXValueCGSizeType}",
+                                      "index": 28,
+                                      "role": "AXButton"
+                                    }
+                                  ],
+                                  "index": 23,
+                                  "role": "AXScrollBar"
+                                }
+                              ],
+                              "index": 16,
+                              "role": "AXScrollArea"
+                            }
+                          ],
+                          "index": 11,
+                          "role": "AXGroup"
+                        },
+                        {
+                          "AXEnabled": "0",
+                          "AXPosition": "<AXValue 0x7830cc0000> {value = x:740.000000 y:142.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0000> {value = w:1.000000 h:572.000000 type = kAXValueCGSizeType}",
+                          "AXValue": "196",
+                          "index": 29,
+                          "role": "AXSplitter"
+                        },
+                        {
+                          "AXPosition": "<AXValue 0x7830cc0000> {value = x:741.000000 y:142.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0000> {value = w:703.000000 h:572.000000 type = kAXValueCGSizeType}",
+                          "children": [
+                            {
+                              "AXDescription": "Trang trước",
+                              "AXEnabled": "0",
+                              "AXPosition": "<AXValue 0x7830cc0000> {value = x:1050.500000 y:682.000000 type = kAXValueCGPointType}",
+                              "AXSize": "<AXValue 0x7830cc0000> {value = w:6.000000 h:10.000000 type = kAXValueCGSizeType}",
+                              "index": 31,
+                              "role": "AXButton"
+                            },
+                            {
+                              "AXDescription": "Trang",
+                              "AXEnabled": "1",
+                              "AXPosition": "<AXValue 0x7830cc0000> {value = x:1064.500000 y:680.500000 type = kAXValueCGPointType}",
+                              "AXSize": "<AXValue 0x7830cc0000> {value = w:28.000000 h:13.000000 type = kAXValueCGSizeType}",
+                              "AXValue": "1",
+                              "index": 32,
+                              "role": "AXTextField"
+                            },
+                            {
+                              "AXEnabled": "1",
+                              "AXPosition": "<AXValue 0x7830cc0000> {value = x:1098.500000 y:680.000000 type = kAXValueCGPointType}",
+                              "AXSize": "<AXValue 0x7830cc0000> {value = w:22.000000 h:14.000000 type = kAXValueCGSizeType}",
+                              "AXValue": "/ 10",
+                              "index": 33,
+                              "role": "AXStaticText"
+                            },
+                            {
+                              "AXDescription": "Trang sau",
+                              "AXEnabled": "1",
+                              "AXPosition": "<AXValue 0x7830cc0000> {value = x:1128.500000 y:682.000000 type = kAXValueCGPointType}",
+                              "AXSize": "<AXValue 0x7830cc0000> {value = w:6.000000 h:10.000000 type = kAXValueCGSizeType}",
+                              "index": 34,
+                              "role": "AXButton"
+                            },
+                            {
+                              "AXPosition": "<AXValue 0x7830cc0000> {value = x:741.000000 y:142.000000 type = kAXValueCGPointType}",
+                              "AXSize": "<AXValue 0x7830cc0000> {value = w:703.000000 h:572.000000 type = kAXValueCGSizeType}",
+                              "children": [
+                                {
+                                  "AXDescription": "tài liệu",
+                                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:746.500000 y:136.500000 type = kAXValueCGPointType}",
+                                  "AXSize": "<AXValue 0x7830cc0030> {value = w:674.954622 h:9531.075630 type = kAXValueCGSizeType}",
+                                  "children": [
+                                    {
+                                      "AXEnabled": "0",
+                                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:750.977311 y:141.816807 type = kAXValueCGPointType}",
+                                      "AXSize": "<AXValue 0x7830cc0030> {value = w:666.000000 h:942.473950 type = kAXValueCGSizeType}",
+                                      "index": 37,
+                                      "role": "AXPage"
+                                    },
+                                    {
+                                      "AXEnabled": "0",
+                                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:750.977311 y:1094.924370 type = kAXValueCGPointType}",
+                                      "AXSize": "<AXValue 0x7830cc0030> {value = w:666.000000 h:942.473950 type = kAXValueCGSizeType}",
+                                      "index": 38,
+                                      "role": "AXPage"
+                                    },
+                                    {
+                                      "AXEnabled": "0",
+                                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:750.977311 y:2048.031933 type = kAXValueCGPointType}",
+                                      "AXSize": "<AXValue 0x7830cc0030> {value = w:666.000000 h:942.473950 type = kAXValueCGSizeType}",
+                                      "index": 39,
+                                      "role": "AXPage"
+                                    },
+                                    {
+                                      "AXEnabled": "0",
+                                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:750.977311 y:3001.139496 type = kAXValueCGPointType}",
+                                      "AXSize": "<AXValue 0x7830cc0030> {value = w:666.000000 h:942.473950 type = kAXValueCGSizeType}",
+                                      "index": 40,
+                                      "role": "AXPage"
+                                    },
+                                    {
+                                      "AXEnabled": "0",
+                                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:750.977311 y:3954.247059 type = kAXValueCGPointType}",
+                                      "AXSize": "<AXValue 0x7830cc0030> {value = w:666.000000 h:942.473950 type = kAXValueCGSizeType}",
+                                      "index": 41,
+                                      "role": "AXPage"
+                                    },
+                                    {
+                                      "AXEnabled": "0",
+                                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:750.977311 y:4907.354622 type = kAXValueCGPointType}",
+                                      "AXSize": "<AXValue 0x7830cc0030> {value = w:666.000000 h:942.473950 type = kAXValueCGSizeType}",
+                                      "index": 42,
+                                      "role": "AXPage"
+                                    },
+                                    {
+                                      "AXEnabled": "0",
+                                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:750.977311 y:5860.462185 type = kAXValueCGPointType}",
+                                      "AXSize": "<AXValue 0x7830cc0030> {value = w:666.000000 h:942.473950 type = kAXValueCGSizeType}",
+                                      "index": 43,
+                                      "role": "AXPage"
+                                    },
+                                    {
+                                      "AXEnabled": "0",
+                                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:750.977311 y:6813.569748 type = kAXValueCGPointType}",
+                                      "AXSize": "<AXValue 0x7830cc0030> {value = w:666.000000 h:942.473950 type = kAXValueCGSizeType}",
+                                      "index": 44,
+                                      "role": "AXPage"
+                                    },
+                                    {
+                                      "AXEnabled": "0",
+                                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:750.977311 y:7766.677311 type = kAXValueCGPointType}",
+                                      "AXSize": "<AXValue 0x7830cc0030> {value = w:666.000000 h:942.473950 type = kAXValueCGSizeType}",
+                                      "index": 45,
+                                      "role": "AXPage"
+                                    },
+                                    {
+                                      "AXEnabled": "0",
+                                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:750.977311 y:8719.784874 type = kAXValueCGPointType}",
+                                      "AXSize": "<AXValue 0x7830cc0030> {value = w:666.000000 h:942.473950 type = kAXValueCGSizeType}",
+                                      "index": 46,
+                                      "role": "AXPage"
+                                    }
+                                  ],
+                                  "index": 36,
+                                  "role": "AXGroup"
+                                },
+                                {
+                                  "AXEnabled": "1",
+                                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:1426.000000 y:141.000000 type = kAXValueCGPointType}",
+                                  "AXSize": "<AXValue 0x7830cc0030> {value = w:19.000000 h:566.500000 type = kAXValueCGSizeType}",
+                                  "AXValue": "0.0006139026197555711",
+                                  "children": [
+                                    {
+                                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:1430.000000 y:145.000000 type = kAXValueCGPointType}",
+                                      "AXSize": "<AXValue 0x7830cc0030> {value = w:11.000000 h:33.500000 type = kAXValueCGSizeType}",
+                                      "AXValue": "0.0006139026197555711",
+                                      "index": 48,
+                                      "role": "AXValueIndicator"
+                                    },
+                                    {
+                                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:1427.000000 y:142.000000 type = kAXValueCGPointType}",
+                                      "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                                      "index": 49,
+                                      "role": "AXButton"
+                                    },
+                                    {
+                                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:1427.000000 y:142.000000 type = kAXValueCGPointType}",
+                                      "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                                      "index": 50,
+                                      "role": "AXButton"
+                                    },
+                                    {
+                                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:1430.000000 y:179.000000 type = kAXValueCGPointType}",
+                                      "AXSize": "<AXValue 0x7830cc0030> {value = w:11.000000 h:524.500000 type = kAXValueCGSizeType}",
+                                      "index": 51,
+                                      "role": "AXButton"
+                                    },
+                                    {
+                                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:1430.000000 y:145.000000 type = kAXValueCGPointType}",
+                                      "AXSize": "<AXValue 0x7830cc0030> {value = w:11.000000 h:0.000000 type = kAXValueCGSizeType}",
+                                      "index": 52,
+                                      "role": "AXButton"
+                                    }
+                                  ],
+                                  "index": 47,
+                                  "role": "AXScrollBar"
+                                }
+                              ],
+                              "index": 35,
+                              "role": "AXScrollArea"
+                            }
+                          ],
+                          "index": 30,
+                          "role": "AXGroup"
+                        }
+                      ],
+                      "index": 10,
+                      "role": "AXSplitGroup"
+                    }
+                  ],
+                  "index": 4,
+                  "role": "AXGroup"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0000> {value = x:1443.500000 y:114.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0000> {value = w:0.500000 h:600.000000 type = kAXValueCGSizeType}",
+                  "AXValue": "899.5",
+                  "index": 53,
+                  "role": "AXSplitter"
+                }
+              ],
+              "index": 3,
+              "role": "AXSplitGroup"
+            }
+          ],
+          "index": 2,
+          "role": "AXGroup"
+        },
+        {
+          "AXPosition": "<AXValue 0x7830cc0000> {value = x:544.000000 y:62.000000 type = kAXValueCGPointType}",
+          "AXSize": "<AXValue 0x7830cc0000> {value = w:900.000000 h:52.000000 type = kAXValueCGSizeType}",
+          "children": [
+            {
+              "AXDescription": "Thanh bên tài liệu",
+              "AXEnabled": "1",
+              "AXPosition": "<AXValue 0x7830cc0000> {value = x:636.000000 y:62.000000 type = kAXValueCGPointType}",
+              "AXSize": "<AXValue 0x7830cc0000> {value = w:44.000000 h:52.000000 type = kAXValueCGSizeType}",
+              "index": 55,
+              "role": "AXButton"
+            },
+            {
+              "AXPosition": "<AXValue 0x7830cc0000> {value = x:938.000000 y:62.000000 type = kAXValueCGPointType}",
+              "AXSize": "<AXValue 0x7830cc0000> {value = w:124.000000 h:52.000000 type = kAXValueCGSizeType}",
+              "children": [
+                {
+                  "AXDescription": "Thu phóng",
+                  "AXEnabled": "1",
+                  "AXIdentifier": "workspace.zoom",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:942.000000 y:70.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:116.000000 h:36.000000 type = kAXValueCGSizeType}",
+                  "AXValue": "Vừa chiều rộng",
+                  "index": 57,
+                  "role": "AXPopUpButton"
+                }
+              ],
+              "index": 56,
+              "role": "AXGroup"
+            },
+            {
+              "AXPosition": "<AXValue 0x7830cc0000> {value = x:1062.000000 y:62.000000 type = kAXValueCGPointType}",
+              "AXSize": "<AXValue 0x7830cc0000> {value = w:124.000000 h:52.000000 type = kAXValueCGSizeType}",
+              "children": [
+                {
+                  "AXDescription": "Kiểu hiển thị",
+                  "AXEnabled": "1",
+                  "AXIdentifier": "workspace.viewMode",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:1066.500000 y:70.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:115.500000 h:36.000000 type = kAXValueCGSizeType}",
+                  "AXValue": "<AXUIElement 0x7830c46040> {pid=44815}",
+                  "children": [
+                    {
+                      "AXDescription": "Một trang",
+                      "AXEnabled": "1",
+                      "AXIdentifier": "rectangle.portrait",
+                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:1066.500000 y:70.000000 type = kAXValueCGPointType}",
+                      "AXSize": "<AXValue 0x7830cc0030> {value = w:38.500000 h:36.000000 type = kAXValueCGSizeType}",
+                      "AXValue": "1",
+                      "index": 60,
+                      "role": "AXRadioButton"
+                    },
+                    {
+                      "AXDescription": "Hai trang cạnh nhau",
+                      "AXEnabled": "1",
+                      "AXIdentifier": "rectangle.split.2x1",
+                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:1105.000000 y:70.000000 type = kAXValueCGPointType}",
+                      "AXSize": "<AXValue 0x7830cc0030> {value = w:38.500000 h:36.000000 type = kAXValueCGSizeType}",
+                      "AXValue": "0",
+                      "index": 61,
+                      "role": "AXRadioButton"
+                    },
+                    {
+                      "AXDescription": "Lưới trang",
+                      "AXEnabled": "1",
+                      "AXIdentifier": "square.grid.2x2",
+                      "AXPosition": "<AXValue 0x7830cc0030> {value = x:1143.500000 y:70.000000 type = kAXValueCGPointType}",
+                      "AXSize": "<AXValue 0x7830cc0030> {value = w:38.500000 h:36.000000 type = kAXValueCGSizeType}",
+                      "AXValue": "0",
+                      "index": 62,
+                      "role": "AXRadioButton"
+                    }
+                  ],
+                  "index": 59,
+                  "role": "AXRadioGroup"
+                }
+              ],
+              "index": 58,
+              "role": "AXGroup"
+            },
+            {
+              "AXPosition": "<AXValue 0x7830cc0000> {value = x:1186.000000 y:62.000000 type = kAXValueCGPointType}",
+              "AXSize": "<AXValue 0x7830cc0000> {value = w:51.000000 h:52.000000 type = kAXValueCGSizeType}",
+              "children": [
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "square.and.arrow.up",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:1190.000000 y:70.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:43.000000 h:36.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Chia sẻ và xuất",
+                  "index": 64,
+                  "role": "AXMenuButton"
+                }
+              ],
+              "index": 63,
+              "role": "AXGroup"
+            },
+            {
+              "AXDescription": "Tìm",
+              "AXEnabled": "1",
+              "AXIdentifier": "workspace.search",
+              "AXPosition": "<AXValue 0x7830cc0000> {value = x:1237.000000 y:62.000000 type = kAXValueCGPointType}",
+              "AXSize": "<AXValue 0x7830cc0000> {value = w:44.000000 h:52.000000 type = kAXValueCGSizeType}",
+              "index": 65,
+              "role": "AXButton"
+            },
+            {
+              "AXPosition": "<AXValue 0x7830cc0000> {value = x:1281.000000 y:62.000000 type = kAXValueCGPointType}",
+              "AXSize": "<AXValue 0x7830cc0000> {value = w:115.000000 h:52.000000 type = kAXValueCGSizeType}",
+              "children": [
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "workspace.tools",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:1285.500000 y:70.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:106.500000 h:36.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Công cụ",
+                  "index": 67,
+                  "role": "AXMenuButton"
+                }
+              ],
+              "index": 66,
+              "role": "AXGroup"
+            },
+            {
+              "AXDescription": "Thông tin tài liệu",
+              "AXEnabled": "1",
+              "AXIdentifier": "workspace.inspector",
+              "AXPosition": "<AXValue 0x7830cc0000> {value = x:1396.000000 y:62.000000 type = kAXValueCGPointType}",
+              "AXSize": "<AXValue 0x7830cc0000> {value = w:44.000000 h:52.000000 type = kAXValueCGSizeType}",
+              "AXValue": "Đang ẩn",
+              "index": 68,
+              "role": "AXButton"
+            }
+          ],
+          "index": 54,
+          "role": "AXToolbar"
+        },
+        {
+          "AXEnabled": "1",
+          "AXPosition": "<AXValue 0x7830cc0000> {value = x:562.000000 y:80.000000 type = kAXValueCGPointType}",
+          "AXSize": "<AXValue 0x7830cc0000> {value = w:16.000000 h:16.000000 type = kAXValueCGSizeType}",
+          "index": 69,
+          "role": "AXButton"
+        },
+        {
+          "AXEnabled": "1",
+          "AXPosition": "<AXValue 0x7830cc0000> {value = x:608.000000 y:80.000000 type = kAXValueCGPointType}",
+          "AXSize": "<AXValue 0x7830cc0000> {value = w:16.000000 h:16.000000 type = kAXValueCGSizeType}",
+          "children": [
+            {
+              "AXPosition": "<AXValue 0x7830cc0030> {value = x:609.000000 y:81.000000 type = kAXValueCGPointType}",
+              "AXSize": "<AXValue 0x7830cc0030> {value = w:14.000000 h:14.000000 type = kAXValueCGSizeType}",
+              "children": [
+                {
+                  "AXPosition": "<AXValue 0x7830cc0060> {value = x:609.000000 y:81.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0060> {value = w:14.000000 h:14.000000 type = kAXValueCGSizeType}",
+                  "index": 72,
+                  "role": "AXGroup"
+                }
+              ],
+              "index": 71,
+              "role": "AXGroup"
+            }
+          ],
+          "index": 70,
+          "role": "AXButton"
+        },
+        {
+          "AXEnabled": "1",
+          "AXPosition": "<AXValue 0x7830cc0000> {value = x:585.000000 y:80.000000 type = kAXValueCGPointType}",
+          "AXSize": "<AXValue 0x7830cc0000> {value = w:16.000000 h:16.000000 type = kAXValueCGSizeType}",
+          "index": 73,
+          "role": "AXButton"
+        },
+        {
+          "AXEnabled": "1",
+          "AXPosition": "<AXValue 0x7830cc0000> {value = x:680.000000 y:62.000000 type = kAXValueCGPointType}",
+          "AXSize": "<AXValue 0x7830cc0000> {value = w:258.000000 h:52.000000 type = kAXValueCGSizeType}",
+          "AXValue": "02 Hồ sơ B.pdf",
+          "index": 74,
+          "role": "AXStaticText"
+        },
+        {
+          "AXEnabled": "1",
+          "AXPosition": "<AXValue 0x7830cc0000> {value = x:680.000000 y:62.000000 type = kAXValueCGPointType}",
+          "AXSize": "<AXValue 0x7830cc0000> {value = w:258.000000 h:52.000000 type = kAXValueCGSizeType}",
+          "AXValue": "Trang 1 / 10 · Bản gốc · chỉ đọc",
+          "index": 75,
+          "role": "AXStaticText"
+        }
+      ],
+      "index": 1,
+      "role": "AXWindow"
+    },
+    {
+      "AXEnabled": "1",
+      "AXPosition": "<AXValue 0x7830cc0000> {value = x:0.000000 y:0.000000 type = kAXValueCGPointType}",
+      "AXSize": "<AXValue 0x7830cc0000> {value = w:1512.000000 h:33.000000 type = kAXValueCGSizeType}",
+      "children": [
+        {
+          "AXEnabled": "1",
+          "AXPosition": "<AXValue 0x7830cc0000> {value = x:10.000000 y:0.000000 type = kAXValueCGPointType}",
+          "AXSize": "<AXValue 0x7830cc0000> {value = w:34.000000 h:33.000000 type = kAXValueCGSizeType}",
+          "AXTitle": "Apple",
+          "children": [
+            {
+              "AXEnabled": "1",
+              "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+              "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+              "children": [
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "_aboutThisMacRequested:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Giới thiệu về máy Mac này",
+                  "index": 79,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "_systemInformationRequested:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Thông tin hệ thống",
+                  "index": 80,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 81,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "_systemSettingsRequested:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Cài đặt hệ thống…",
+                  "index": 82,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "_appStoreRequested:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "App Store",
+                  "index": 83,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 84,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "_forceQuitPanelRequested:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Bắt buộc thoát…",
+                  "index": 85,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "_forceQuitRequested:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Bắt buộc thoát ViePDF",
+                  "index": 86,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 87,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "_sleepRequested:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Ngủ",
+                  "index": 88,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "_restartRequested:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Khởi động lại…",
+                  "index": 89,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "_restartNowRequested:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Khởi động lại",
+                  "index": 90,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "_shutDownRequested:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Tắt máy…",
+                  "index": 91,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "_shutDownNowRequested:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Tắt máy",
+                  "index": 92,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 93,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "_lockScreenRequested:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Khóa màn hình",
+                  "index": 94,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "_logOutRequested:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Đăng xuất nguyenduchai…",
+                  "index": 95,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "_logOutNowRequested:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Đăng xuất nguyenduchai",
+                  "index": 96,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 97,
+                  "role": "AXMenuItem"
+                }
+              ],
+              "index": 78,
+              "role": "AXMenu"
+            }
+          ],
+          "index": 77,
+          "role": "AXMenuBarItem"
+        },
+        {
+          "AXEnabled": "1",
+          "AXPosition": "<AXValue 0x7830cc0000> {value = x:43.000000 y:0.000000 type = kAXValueCGPointType}",
+          "AXSize": "<AXValue 0x7830cc0000> {value = w:71.000000 h:33.000000 type = kAXValueCGSizeType}",
+          "AXTitle": "ViePDF",
+          "children": [
+            {
+              "AXEnabled": "1",
+              "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+              "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+              "children": [
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "orderFrontStandardAboutPanel:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Giới thiệu về ViePDF",
+                  "index": 100,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 101,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Cài đặt…",
+                  "index": 102,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 103,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Dịch vụ",
+                  "children": [
+                    {
+                      "AXEnabled": "1",
+                      "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                      "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                      "children": [
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_processRequest:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Activity Monitor",
+                          "index": 106,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_processRequest:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Allocations & Leaks",
+                          "index": 107,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_processRequest:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "File Activity",
+                          "index": 108,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_processRequest:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "System Trace",
+                          "index": 109,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_processRequest:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Time Profile Active Application",
+                          "index": 110,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_processRequest:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Time Profile App Under Mouse",
+                          "index": 111,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_processRequest:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Time Profile Entire System",
+                          "index": 112,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_processRequest:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Toggle Instruments Recording",
+                          "index": 113,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_configureServicesMenu:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Cài đặt dịch vụ…",
+                          "index": 114,
+                          "role": "AXMenuItem"
+                        }
+                      ],
+                      "index": 105,
+                      "role": "AXMenu"
+                    }
+                  ],
+                  "index": 104,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 115,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "hide:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Ẩn ViePDF",
+                  "index": 116,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "hideOtherApplications:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Ẩn các mục khác",
+                  "index": 117,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXIdentifier": "unhideAllApplications:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Hiển thị tất cả",
+                  "index": 118,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 119,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "terminate:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Thoát ViePDF",
+                  "index": 120,
+                  "role": "AXMenuItem"
+                }
+              ],
+              "index": 99,
+              "role": "AXMenu"
+            }
+          ],
+          "index": 98,
+          "role": "AXMenuBarItem"
+        },
+        {
+          "AXEnabled": "1",
+          "AXPosition": "<AXValue 0x7830cc0000> {value = x:113.000000 y:0.000000 type = kAXValueCGPointType}",
+          "AXSize": "<AXValue 0x7830cc0000> {value = w:45.000000 h:33.000000 type = kAXValueCGSizeType}",
+          "AXTitle": "Tệp",
+          "children": [
+            {
+              "AXEnabled": "1",
+              "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+              "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+              "children": [
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Mở…",
+                  "index": 123,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "ID(id: 11)",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Mở gần đây",
+                  "children": [
+                    {
+                      "AXEnabled": "1",
+                      "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                      "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                      "children": [
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "02 Hồ sơ B.pdf",
+                          "index": 126,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "01 Hồ sơ A.pdf",
+                          "index": 127,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "03 Biên bản làm việc.pdf",
+                          "index": 128,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "CK 935531.pdf",
+                          "index": 129,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "So_do_thua_dat_ong_Nhat.pdf",
+                          "index": 130,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Doi_chieu_khoan_vay_va_so_do_A4.pdf",
+                          "index": 131,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Hợp đồng tín dụng số 190.pdf",
+                          "index": 132,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Hợp đồng tín dụng số 189.pdf",
+                          "index": 133,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Mẫu - làm việc.pdf",
+                          "index": 134,
+                          "role": "AXMenuItem"
+                        }
+                      ],
+                      "index": 125,
+                      "role": "AXMenu"
+                    }
+                  ],
+                  "index": 124,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 135,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "performClose:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Đóng",
+                  "index": 136,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "closeAll:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Đóng tất cả",
+                  "index": 137,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 138,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Tạo bản làm việc…",
+                  "index": 139,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Lưu",
+                  "index": 140,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 141,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Xuất bản sao…",
+                  "index": 142,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 143,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "In…",
+                  "index": 144,
+                  "role": "AXMenuItem"
+                }
+              ],
+              "index": 122,
+              "role": "AXMenu"
+            }
+          ],
+          "index": 121,
+          "role": "AXMenuBarItem"
+        },
+        {
+          "AXEnabled": "1",
+          "AXPosition": "<AXValue 0x7830cc0000> {value = x:157.000000 y:0.000000 type = kAXValueCGPointType}",
+          "AXSize": "<AXValue 0x7830cc0000> {value = w:45.000000 h:33.000000 type = kAXValueCGSizeType}",
+          "AXTitle": "Sửa",
+          "children": [
+            {
+              "AXEnabled": "1",
+              "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+              "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+              "children": [
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Hoàn tác",
+                  "index": 147,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Làm lại",
+                  "index": 148,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 149,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXIdentifier": "cut:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Cắt",
+                  "index": 150,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXIdentifier": "copy:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Sao chép",
+                  "index": 151,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXIdentifier": "paste:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Dán",
+                  "index": 152,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXIdentifier": "delete:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Xóa",
+                  "index": 153,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXIdentifier": "selectAll:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Chọn tất cả",
+                  "index": 154,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 155,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Tìm…",
+                  "index": 156,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Che đen mọi kết quả tìm",
+                  "index": 157,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXIdentifier": "_NSMenuItemLegacyWritingToolsSeparatorIdentifier",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 158,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "__NSTextViewContextSubmenuIdentifierWritingTools",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Công cụ viết",
+                  "children": [
+                    {
+                      "AXEnabled": "1",
+                      "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                      "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                      "children": [
+                        {
+                          "AXEnabled": "0",
+                          "AXIdentifier": "showWritingTools:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Hiển thị công cụ viết",
+                          "index": 161,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "0",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "index": 162,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "0",
+                          "AXIdentifier": "showWritingTools:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Hiệu đính",
+                          "index": 163,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "0",
+                          "AXIdentifier": "showWritingTools:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Viết lại",
+                          "index": 164,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "0",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "index": 165,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "0",
+                          "AXIdentifier": "showWritingTools:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Chuyển thành Thân thiện",
+                          "index": 166,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "0",
+                          "AXIdentifier": "showWritingTools:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Chuyển thành Chuyên nghiệp",
+                          "index": 167,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "0",
+                          "AXIdentifier": "showWritingTools:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Chuyển thành Ngắn gọn",
+                          "index": 168,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "0",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "index": 169,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "0",
+                          "AXIdentifier": "showWritingTools:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Tóm tắt",
+                          "index": 170,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "0",
+                          "AXIdentifier": "showWritingTools:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Tạo các điểm chính",
+                          "index": 171,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "0",
+                          "AXIdentifier": "showWritingTools:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Chuyển thành Danh sách",
+                          "index": 172,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "0",
+                          "AXIdentifier": "showWritingTools:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Chuyển thành Bảng",
+                          "index": 173,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "0",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "index": 174,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "0",
+                          "AXIdentifier": "showWritingTools:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Soạn thảo…",
+                          "index": 175,
+                          "role": "AXMenuItem"
+                        }
+                      ],
+                      "index": 160,
+                      "role": "AXMenu"
+                    }
+                  ],
+                  "index": 159,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 176,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "_NSMenuItemAutoFillIdentifier",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Tự động điền",
+                  "children": [
+                    {
+                      "AXEnabled": "1",
+                      "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                      "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                      "children": [
+                        {
+                          "AXEnabled": "0",
+                          "AXIdentifier": "_handleInsertFromContactsCommand:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Liên hệ…",
+                          "index": 179,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "0",
+                          "AXIdentifier": "_handleInsertFromPasswordsCommand:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Mật khẩu…",
+                          "index": 180,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "0",
+                          "AXIdentifier": "_handleInsertFromCreditCardsCommand:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Thẻ tín dụng…",
+                          "index": 181,
+                          "role": "AXMenuItem"
+                        }
+                      ],
+                      "index": 178,
+                      "role": "AXMenu"
+                    }
+                  ],
+                  "index": 177,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "startDictation:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Bắt đầu Đọc chính tả…",
+                  "index": 182,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "orderFrontCharacterPalette:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Biểu tượng & Ký hiệu",
+                  "index": 183,
+                  "role": "AXMenuItem"
+                }
+              ],
+              "index": 146,
+              "role": "AXMenu"
+            }
+          ],
+          "index": 145,
+          "role": "AXMenuBarItem"
+        },
+        {
+          "AXEnabled": "1",
+          "AXPosition": "<AXValue 0x7830cc0000> {value = x:201.000000 y:0.000000 type = kAXValueCGPointType}",
+          "AXSize": "<AXValue 0x7830cc0000> {value = w:50.000000 h:33.000000 type = kAXValueCGSizeType}",
+          "AXTitle": "Xem",
+          "children": [
+            {
+              "AXEnabled": "1",
+              "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+              "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+              "children": [
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "ID(id: 31)",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Tác vụ",
+                  "children": [
+                    {
+                      "AXEnabled": "1",
+                      "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                      "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                      "children": [
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Đọc",
+                          "index": 188,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Chú thích",
+                          "index": 189,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Sắp xếp trang",
+                          "index": 190,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Nhận dạng chữ (OCR)",
+                          "index": 191,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Xuất và bảo vệ",
+                          "index": 192,
+                          "role": "AXMenuItem"
+                        }
+                      ],
+                      "index": 187,
+                      "role": "AXMenu"
+                    }
+                  ],
+                  "index": 186,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "ID(id: 32)",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Thanh bên",
+                  "children": [
+                    {
+                      "AXEnabled": "1",
+                      "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                      "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                      "children": [
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Hiện thanh bên",
+                          "index": 195,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "0",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "index": 196,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Trang",
+                          "index": 197,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Mục lục",
+                          "index": 198,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Chú thích",
+                          "index": 199,
+                          "role": "AXMenuItem"
+                        }
+                      ],
+                      "index": 194,
+                      "role": "AXMenu"
+                    }
+                  ],
+                  "index": 193,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Bảng thuộc tính",
+                  "index": 200,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 201,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Một trang",
+                  "index": 202,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Hai trang cạnh nhau",
+                  "index": 203,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 204,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Phóng to",
+                  "index": 205,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Thu nhỏ",
+                  "index": 206,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Kích thước thật",
+                  "index": 207,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Vừa chiều rộng",
+                  "index": 208,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 209,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Chế độ đêm",
+                  "index": 210,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "toggleFullScreen:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Chuyển sang Toàn Màn hình",
+                  "index": 211,
+                  "role": "AXMenuItem"
+                }
+              ],
+              "index": 185,
+              "role": "AXMenu"
+            }
+          ],
+          "index": 184,
+          "role": "AXMenuBarItem"
+        },
+        {
+          "AXEnabled": "1",
+          "AXPosition": "<AXValue 0x7830cc0000> {value = x:250.000000 y:0.000000 type = kAXValueCGPointType}",
+          "AXSize": "<AXValue 0x7830cc0000> {value = w:83.000000 h:33.000000 type = kAXValueCGSizeType}",
+          "AXTitle": "Chú thích",
+          "children": [
+            {
+              "AXEnabled": "1",
+              "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+              "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+              "children": [
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Chọn đối tượng",
+                  "index": 214,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Chọn bằng lasso",
+                  "index": 215,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 216,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Đánh dấu",
+                  "index": 217,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Ghi chú",
+                  "index": 218,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Thêm chữ",
+                  "index": 219,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Chèn ảnh…",
+                  "index": 220,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 221,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Vẽ tự do",
+                  "index": 222,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Chữ nhật",
+                  "index": 223,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Hình tròn",
+                  "index": 224,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 225,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Tẩy cả nét",
+                  "index": 226,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Tẩy đoạn nét",
+                  "index": 227,
+                  "role": "AXMenuItem"
+                }
+              ],
+              "index": 213,
+              "role": "AXMenu"
+            }
+          ],
+          "index": 212,
+          "role": "AXMenuBarItem"
+        },
+        {
+          "AXEnabled": "1",
+          "AXPosition": "<AXValue 0x7830cc0000> {value = x:332.000000 y:0.000000 type = kAXValueCGPointType}",
+          "AXSize": "<AXValue 0x7830cc0000> {value = w:58.000000 h:33.000000 type = kAXValueCGSizeType}",
+          "AXTitle": "Trang",
+          "children": [
+            {
+              "AXEnabled": "1",
+              "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+              "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+              "children": [
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Xoay phải",
+                  "index": 230,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Xóa trang đã chọn",
+                  "index": 231,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 232,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "ID(id: 64)",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Chèn",
+                  "children": [
+                    {
+                      "AXEnabled": "1",
+                      "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                      "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                      "children": [
+                        {
+                          "AXEnabled": "0",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Trang trắng",
+                          "index": 235,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "0",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Trang từ PDF…",
+                          "index": 236,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "0",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Ảnh thành trang…",
+                          "index": 237,
+                          "role": "AXMenuItem"
+                        }
+                      ],
+                      "index": 234,
+                      "role": "AXMenu"
+                    }
+                  ],
+                  "index": 233,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Gộp PDF…",
+                  "index": 238,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Tách PDF…",
+                  "index": 239,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Trích trang đã chọn…",
+                  "index": 240,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 241,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Watermark…",
+                  "index": 242,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Cắt phối cảnh",
+                  "index": 243,
+                  "role": "AXMenuItem"
+                }
+              ],
+              "index": 229,
+              "role": "AXMenu"
+            }
+          ],
+          "index": 228,
+          "role": "AXMenuBarItem"
+        },
+        {
+          "AXEnabled": "1",
+          "AXPosition": "<AXValue 0x7830cc0000> {value = x:389.000000 y:0.000000 type = kAXValueCGPointType}",
+          "AXSize": "<AXValue 0x7830cc0000> {value = w:50.000000 h:33.000000 type = kAXValueCGSizeType}",
+          "AXTitle": "OCR",
+          "children": [
+            {
+              "AXEnabled": "1",
+              "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+              "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+              "children": [
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Nhận dạng trang này",
+                  "index": 246,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Nhận dạng toàn tài liệu",
+                  "index": 247,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 248,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Tạo PDF tìm kiếm được…",
+                  "index": 249,
+                  "role": "AXMenuItem"
+                }
+              ],
+              "index": 245,
+              "role": "AXMenu"
+            }
+          ],
+          "index": 244,
+          "role": "AXMenuBarItem"
+        },
+        {
+          "AXEnabled": "1",
+          "AXPosition": "<AXValue 0x7830cc0000> {value = x:438.000000 y:0.000000 type = kAXValueCGPointType}",
+          "AXSize": "<AXValue 0x7830cc0000> {value = w:75.000000 h:33.000000 type = kAXValueCGSizeType}",
+          "AXTitle": "Công cụ",
+          "children": [
+            {
+              "AXEnabled": "1",
+              "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+              "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+              "children": [
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Điền biểu mẫu",
+                  "index": 252,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Mẫu chữ ký vẽ…",
+                  "index": 253,
+                  "role": "AXMenuItem"
+                }
+              ],
+              "index": 251,
+              "role": "AXMenu"
+            }
+          ],
+          "index": 250,
+          "role": "AXMenuBarItem"
+        },
+        {
+          "AXEnabled": "1",
+          "AXPosition": "<AXValue 0x7830cc0000> {value = x:512.000000 y:0.000000 type = kAXValueCGPointType}",
+          "AXSize": "<AXValue 0x7830cc0000> {value = w:66.000000 h:33.000000 type = kAXValueCGSizeType}",
+          "AXTitle": "Cửa sổ",
+          "children": [
+            {
+              "AXEnabled": "1",
+              "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+              "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+              "children": [
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "performMiniaturize:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Thu nhỏ",
+                  "index": 256,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "miniaturizeAll:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Thu nhỏ Tất cả",
+                  "index": 257,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "performZoom:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Thu phóng",
+                  "index": 258,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "zoomAll:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Thu phóng Tất cả",
+                  "index": 259,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "_zoomFill:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Lấp đầy",
+                  "index": 260,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "_zoomCenter:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Chính giữa",
+                  "index": 261,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 262,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Di chuyển & định cỡ lại",
+                  "children": [
+                    {
+                      "AXEnabled": "1",
+                      "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                      "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                      "children": [
+                        {
+                          "AXEnabled": "0",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Nửa màn hình",
+                          "index": 265,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_zoomLeft:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Bên trái",
+                          "index": 266,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_zoomRight:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Bên phải",
+                          "index": 267,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_zoomTop:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Trên cùng",
+                          "index": 268,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_zoomBottom:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Dưới cùng",
+                          "index": 269,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "0",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "index": 270,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "0",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Góc phần tư",
+                          "index": 271,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_zoomTopLeft:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Trên cùng bên trái",
+                          "index": 272,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_zoomTopRight:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Trên cùng bên phải",
+                          "index": 273,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_zoomBottomLeft:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Dưới cùng bên trái",
+                          "index": 274,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_zoomBottomRight:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Dưới cùng bên phải",
+                          "index": 275,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "0",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "index": 276,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "0",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Sắp xếp",
+                          "index": 277,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_zoomLeftAndRight:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Bên trái & bên phải",
+                          "index": 278,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_zoomLeftThreeUp:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Bên trái & góc phần tư",
+                          "index": 279,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_zoomRightAndLeft:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Bên phải & bên trái",
+                          "index": 280,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_zoomRightThreeUp:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Bên phải & góc phần tư",
+                          "index": 281,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_zoomTopAndBottom:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Trên cùng & dưới cùng",
+                          "index": 282,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_zoomTopThreeUp:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Trên cùng & góc phần tư",
+                          "index": 283,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_zoomBottomAndTop:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Dưới cùng & trên cùng",
+                          "index": 284,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_zoomBottomThreeUp:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Dưới cùng & góc phần tư",
+                          "index": 285,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_zoomQuarters:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Góc phần tư",
+                          "index": 286,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "0",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "index": 287,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "0",
+                          "AXIdentifier": "_zoomUntile:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Quay lại kích cỡ trước đó",
+                          "index": 288,
+                          "role": "AXMenuItem"
+                        }
+                      ],
+                      "index": 264,
+                      "role": "AXMenu"
+                    }
+                  ],
+                  "index": 263,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Xếp cạnh nhau toàn màn hình",
+                  "children": [
+                    {
+                      "AXEnabled": "1",
+                      "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                      "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                      "children": [
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_tileLeft:",
+                          "AXPosition": "<AXValue 0x7830cc0090> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0090> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Bên trái màn hình",
+                          "index": 291,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "_tileRight:",
+                          "AXPosition": "<AXValue 0x7830cc0090> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0090> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Bên phải màn hình",
+                          "index": 292,
+                          "role": "AXMenuItem"
+                        }
+                      ],
+                      "index": 290,
+                      "role": "AXMenu"
+                    }
+                  ],
+                  "index": 289,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 293,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "ID(id: 90)",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Chuyển tới tab",
+                  "children": [
+                    {
+                      "AXEnabled": "1",
+                      "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                      "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                      "children": [
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Tab 1",
+                          "index": 296,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Tab 2",
+                          "index": 297,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Tab 3",
+                          "index": 298,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Tab 4",
+                          "index": 299,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Tab 5",
+                          "index": 300,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Tab 6",
+                          "index": 301,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Tab 7",
+                          "index": 302,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Tab 8",
+                          "index": 303,
+                          "role": "AXMenuItem"
+                        },
+                        {
+                          "AXEnabled": "1",
+                          "AXIdentifier": "menuAction:",
+                          "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                          "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                          "AXTitle": "Tab 9",
+                          "index": 304,
+                          "role": "AXMenuItem"
+                        }
+                      ],
+                      "index": 295,
+                      "role": "AXMenu"
+                    }
+                  ],
+                  "index": 294,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 305,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "arrangeInFront:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Đưa tất cả lên Phía trước",
+                  "index": 306,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "alternateArrangeInFront:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Sắp xếp lên Trước",
+                  "index": 307,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXIdentifier": "_removeWindowFromStageManagerSet:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Xóa cửa sổ khỏi nhóm",
+                  "index": 308,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "0",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "index": 309,
+                  "role": "AXMenuItem"
+                },
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "makeKeyAndOrderFront:",
+                  "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "02 Hồ sơ B.pdf (Trang 1 / 10 · Bản gốc · chỉ đọc)",
+                  "index": 310,
+                  "role": "AXMenuItem"
+                }
+              ],
+              "index": 255,
+              "role": "AXMenu"
+            }
+          ],
+          "index": 254,
+          "role": "AXMenuBarItem"
+        },
+        {
+          "AXEnabled": "1",
+          "AXPosition": "<AXValue 0x7830cc0000> {value = x:577.000000 y:0.000000 type = kAXValueCGPointType}",
+          "AXSize": "<AXValue 0x7830cc0000> {value = w:74.000000 h:33.000000 type = kAXValueCGSizeType}",
+          "AXTitle": "Trợ giúp",
+          "children": [
+            {
+              "AXEnabled": "1",
+              "AXPosition": "<AXValue 0x7830cc0030> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+              "AXSize": "<AXValue 0x7830cc0030> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+              "children": [
+                {
+                  "AXEnabled": "1",
+                  "AXIdentifier": "menuAction:",
+                  "AXPosition": "<AXValue 0x7830cc0060> {value = x:0.000000 y:982.000000 type = kAXValueCGPointType}",
+                  "AXSize": "<AXValue 0x7830cc0060> {value = w:0.000000 h:0.000000 type = kAXValueCGSizeType}",
+                  "AXTitle": "Phím tắt ViePDF",
+                  "index": 313,
+                  "role": "AXMenuItem"
+                }
+              ],
+              "index": 312,
+              "role": "AXMenu"
+            }
+          ],
+          "index": 311,
+          "role": "AXMenuBarItem"
+        }
+      ],
+      "index": 76,
+      "role": "AXMenuBar"
+    }
+  ],
+  "index": 0,
+  "role": "AXApplication"
+}

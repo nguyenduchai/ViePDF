@@ -1,0 +1,74 @@
+{
+  "method": "public AX and Launch Services; not XCTest",
+  "results": [
+    {
+      "case": "cold external open creates one document workspace",
+      "passed": true
+    },
+    {
+      "case": "the New Window command is gone (one window, build 56)",
+      "passed": true
+    },
+    {
+      "case": "Settings no longer offers opening PDFs in a new window",
+      "passed": true
+    },
+    {
+      "case": "page navigation commits page 4 via 4→5→4",
+      "passed": true
+    },
+    {
+      "case": "a Finder PDF opens as a tab of the same window",
+      "passed": true
+    },
+    {
+      "case": "reopening an existing PDF reuses its tab",
+      "passed": true
+    },
+    {
+      "case": "English switch preserves both open documents",
+      "passed": true
+    },
+    {
+      "case": "Vietnamese switch keeps the single window",
+      "passed": true
+    },
+    {
+      "case": "normal Quit saves one window with both tabs",
+      "passed": true
+    },
+    {
+      "case": "saved reading positions include page 4",
+      "passed": true
+    },
+    {
+      "case": "relaunch restores one window",
+      "passed": true
+    },
+    {
+      "case": "restored page is shown as 4",
+      "passed": true
+    },
+    {
+      "case": "restored tabs retain both Unicode filenames",
+      "passed": true
+    },
+    {
+      "case": "opening a PDF from Finder at launch also restores the previous tabs and selects the new one",
+      "passed": true
+    },
+    {
+      "case": "disabling restore clears reading session",
+      "passed": true
+    },
+    {
+      "case": "a third PDF becomes a third tab in the same window",
+      "passed": true
+    }
+  ],
+  "pass": 16,
+  "fail": 0,
+  "complete": true,
+  "fixtureFiles": 6,
+  "changedInputs": []
+}

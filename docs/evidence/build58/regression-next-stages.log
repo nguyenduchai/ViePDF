@@ -1,0 +1,30 @@
+tests/NextStagesQA.swift:9:100: warning: immutable value 'fm' was never used; consider replacing with '_' or removing it [#NoUsage]
+  7 |     @MainActor static func main() async throws {
+  8 |         _ = NSApplication.shared;UserDefaults.standard.register(defaults:["autosave":false])
+  9 |         let root=URL(fileURLWithPath:ProcessInfo.processInfo.environment["MOPDF_DATA_DIRECTORY"]!),fm=FileManager.default
+    |                                                                                                    `- warning: immutable value 'fm' was never used; consider replacing with '_' or removing it [#NoUsage]
+ 10 |         var results:[Result]=[]
+ 11 |         func check(_ value:Bool,_ detail:String) {let id=String(format:"NEXT%03d",results.count+1);results.append(Result(id:id,passed:value,detail:detail));print("\(value ? "PASS":"FAIL") [\(id)] \(detail)");fflush(nil)}
+
+[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>
+PASS [NEXT001] Saving preserves a nested outline
+PASS [NEXT002] Required and read-only flags are read from the field
+PASS [NEXT003] Saving keeps an older field rule untouched
+PASS [NEXT004] Saving keeps the stored calculated value
+PASS [NEXT005] Saving keeps every authored field
+PASS [NEXT006] A read-only calculated field cannot be typed over
+PASS [NEXT007] Metadata cleanup preserves visible original text
+PASS [NEXT008] Metadata cleanup removes document author
+PASS [NEXT009] Full rewrite drops unreachable XMP/attachment bytes
+PASS [NEXT010] Cleanup drops script payload bytes
+PASS [NEXT011] Cleanup preserves authored AcroForm fields
+PASS [NEXT012] Raster-only cleanup removes stored text
+PASS [NEXT013] Raster-only cleanup removes interactive forms
+PASS [NEXT014] Disabled OCR preparation preserves original image bytes
+PASS [NEXT015] Deskew estimates a synthetic three-degree scan slope
+PASS [NEXT016] Deskew output is measured as horizontal on a second pass
+PASS [NEXT017] Prepared OCR boxes map back to source page coordinates
+PASS [NEXT018] Deskew and noise reduction return a decodable image
+PASS [NEXT019] Malformed OCR image rejects
+RESULT: 19 PASS / 0 FAIL
+Evidence: /tmp/viopdf-next.Xv5iE0

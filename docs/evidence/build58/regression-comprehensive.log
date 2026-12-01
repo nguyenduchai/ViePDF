@@ -1,0 +1,104 @@
+PASS [A01] Valid PDF opens with expected pages
+CoreGraphics PDF has logged an error. Set environment variable "CG_PDF_VERBOSE" to learn more.
+PASS [A02] Invalid PDF rejects without crashing
+PASS [A03] Zero-byte PDF rejects
+PASS [A04] Missing PDF rejects
+PASS [A05] Invalid page indices return no page
+PASS [A06] Failed open preserves existing session
+PASS [A07] Save without document reports failure
+PASS [A08] Unwritable destination reports save failure
+PASS [A09] Successful open clears the previous open error
+PASS [A10] Reopening an invalid PDF cannot duplicate a tab ID or crash tab titles
+PASS [A11] Reusing a library ID for a different URL preserves the existing tab
+PASS [A12] Closing and reopening a failed tab keeps tab identities unique
+PASS [S01] Encryption accepts omitted owner password
+PASS [S02] Encrypted PDF requires a password even with omitted owner
+PASS [S03] Wrong password does not unlock
+PASS [S04] Correct user password opens all pages
+PASS [S05] Empty user password rejects encryption
+PASS [S06] Optimized export remains readable
+PASS [S07] Locked PDF disables edits and requests password
+PASS [S08] Wrong password keeps locked state and reports error
+PASS [S09] Correct password enables editing and clears password error
+PASS [S10] Unlock invalidates lock observation so editing controls enable immediately
+PASS [P01] Extract preserves selected pages and order
+PASS [P02] Extract leaves source page ownership intact
+PASS [P03] Extracted page is independent of source
+PASS [P04] Editing extracted PDF does not alter original PDF
+PASS [P05] Empty extraction rejects
+PASS [P06] Out-of-range extraction rejects
+PASS [P07] Exchange swaps nonadjacent pages without moving the middle
+PASS [P08] Mixed valid/invalid merge is atomic and preserves original
+PASS [P09] Locked PDF cannot silently merge blank pages
+PASS [P10] Successful merge has undo and dirty state
+PASS [P11] Merge undo restores exactly the source
+PASS [P12] Reversed extraction range reports an error without crashing
+PASS [E01] Compression processes all pages and progress reaches one
+PASS [E02] Compression preserves physical page size
+PASS [E03] Compression preserves image orientation
+PASS [E04] Compression never destroys source text
+PASS [E05] Cancelled compression throws cancellation and preserves original
+PASS [E06] PNG range exports exactly selected page numbers
+PASS [E07] Image export honors requested resolution above page point size
+PASS [E08] JPEG export decodes correctly
+PASS [E09] Invalid image range reports error
+PASS [E10] Text extraction respects page and character limits
+PASS [E11] Negative text limits do not crash
+PASS [E12] Compression preserves rotated physical page orientation
+PASS [F01] Form text and checkbox update independently
+PASS [F02] Form edits support document undo
+PASS [F06] Checkbox undo preserves the text field
+PASS [F07] Checkbox redo restores checked state
+PASS [F03] Form identity refreshes after earlier annotation deletion
+PASS [F04] Clear form resets text and checkbox
+PASS [F08] One undo restores all cleared form values
+PASS [F09] Direct widget change joins document undo history
+PASS [F05] Forms persist through normal save and reopen
+PASS [R01] Redaction targets every matching page
+PASS [R02] Burn removes selectable source text and cover annotations
+PASS [R03] Burn undo restores original text and covers
+PASS [R04] Burn redo removes original text again
+PASS [R05] Saved burned PDF has no selectable secret
+2026-12-01 19:48:11.874 comprehensive-qa[44635:643388] Drawing a PDFPage when its PDFDocument is nil is unsupported.
+PASS [C01] Crop selects expected region and orientation
+PASS [C02] Crop subtracts cropBox origin before mapping points to pixels
+PASS [C03] Crop maps rotated page coordinates to rendered pixels
+PASS [C04] Degenerate crop fails safely
+PASS [C05] Crossed crop quadrilateral rejects
+PASS [C06] Zero crop scale rejects
+PASS [C07] Crop undo restores exact original page including selectable text
+PASS [K06] Signature store persists and trims name
+PASS [K07] Removing signature persists
+PASS [O01] Nested outline resolves destinations and depth
+PASS [O02] Vision OCR recognizes known image text
+PASS [O03] Invalid image reports OCR error
+PASS [O05] Default Vietnamese and English OCR recognizes Vietnamese diacritics
+PASS [O06] Vietnamese-only OCR recognizes Vietnamese diacritics
+PASS [O04] Cancelled OCR cannot write stale results into a newly opened document
+PASS [T01] Page undo follows a previously committed realtime style change
+PASS [T02] Second undo restores the preceding style transaction
+PASS [T03] Undo waits for unfinished IME composition
+PASS [T04] Deleted page cannot retain editable object selection
+PASS [T05] Objects belonging to another document cannot be selected
+PASS [T06] Eraser miss does not dirty or create an undo action
+PASS [T07] Redo cancels an unfinished pointer gesture without committing it
+PASS [D01] 500-page fixture opens within ten seconds on this machine
+METRIC open500_seconds=0.002588987350463867
+PASS [D02] Cancelled previous compression cannot clear the newer running task
+PASS [D03] Cancelling compression stops running state and preserves the source file
+PASS [D05] Disabling autosave cancels already scheduled writes
+PASS [W01] Window close detects uncommitted realtime text after finalizing it
+PASS [W02] Window close waits for native composition to finish
+PASS [W03] Discarding window cancels pending autosave instead of writing after close
+PASS [W04] Save-all finishes only after every document is persisted
+PASS [G01] Default-app setting reads the system handler instead of a stored toggle
+PASS [G02] Successful request is confirmed by reading the handler again
+PASS [G03] Already-default application does not repeat a system request
+PASS [G04] External default-app changes update on refresh
+PASS [G05] A completed request with an unchanged handler cannot report success
+PASS [G06] Permission failure shows Finder instructions and clears busy state
+PASS [G07] System cancellation is not retried or reported as success
+PASS [G08] Missing handler is represented without a false default status
+PASS [G09] Repeated clicks while awaiting macOS issue only one request
+TOTAL 99; PASS 99; FAIL 0
+Fixtures: /tmp/mopdf-tester.O1uVaH

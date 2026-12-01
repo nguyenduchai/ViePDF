@@ -1,0 +1,343 @@
+tests/WorkspaceRegression.swift:583:18: warning: weak variable 'closingModel' was never mutated; consider changing to 'let' constant [#VariableNeverMutated::WeakMutability]
+ 581 |         check(fastLibrary.itemForOpening(url:directA)?.id==preferredID,"Open lookup returns the saved item without a pre-open metadata write")
+ 582 |         let closingWorkspace=DocumentWorkspace(),closingID=closingWorkspace.open(url:directA)
+ 583 |         weak var closingModel=closingWorkspace.viewModels[closingID]
+     |                  `- warning: weak variable 'closingModel' was never mutated; consider changing to 'let' constant [#VariableNeverMutated::WeakMutability]
+ 584 |         closingWorkspace.close(closingID)
+ 585 |         await Task.yield()
+
+tests/WorkspaceRegression.swift:873:82: warning: immutable value 'viewer' was never used; consider replacing with '_' or removing it [#NoUsage]
+ 871 |         do {
+ 872 |             func source(_ path: String) throws -> String { try String(contentsOf: URL(fileURLWithPath: "ViePDF/Sources/" + path), encoding: .utf8) }
+ 873 |             let toolbar = try source("Features/Viewer/WorkspaceToolbarA.swift"), viewer = try source("Features/Viewer/ViewerView.swift")
+     |                                                                                  `- warning: immutable value 'viewer' was never used; consider replacing with '_' or removing it [#NoUsage]
+ 874 |             let library = try source("Features/Library/LibraryView.swift"), design = try source("Features/Viewer/WorkspaceDesign.swift")
+ 875 |             check(toolbar.contains("if #available(macOS 26.0, *)") && toolbar.contains("glassEffect(") && toolbar.contains(".background(.regularMaterial, in: shape)"),
+
+[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>
+[#VariableNeverMutated]: <https://docs.swift.org/compiler/documentation/diagnostics/variable-never-mutated>
+[#WeakMutability]: <https://docs.swift.org/compiler/documentation/diagnostics/weak-mutability>
+PASS: 8 PDFs remain in independent tabs
+PASS: Opening multiple PDFs never merges page counts
+PASS: Opening the same URL reuses its tab
+PASS: Symlink URL reuses the same document
+PASS: Tab drag ordering persists
+PASS: Tab title follows a changed save destination
+PASS: Moving selected pages preserves original PDFPage objects and ordering
+PASS: Undo page move restores the document
+PASS: Redo page move restores the moved group
+PASS: Command-click toggles a separate page in the selection
+PASS: Shift-click selects the page interval
+PASS: Rotate changes only selected pages
+PASS: Batch rotation has one undo step
+PASS: Delete removes exactly the selected pages
+PASS: Undo deletion recovers original pages
+PASS: Deleting all pages cannot leave an unsavable empty document
+PASS: Search returns excerpts and a visible PDF selection
+PASS: Search navigation selects the matching page
+PASS: Highlight applies to native selected text
+PASS: Highlight undo removes the mark
+PASS: Document undo clears any obsolete annotation selection
+PASS: New note opens an inline inspector without a modal
+PASS: Inspector updates annotation text
+PASS: Annotation text undo restores its previous contents
+PASS: Drawing is exclusive of selection, placement and crop
+PASS: Crop excludes other interaction modes
+PASS: Read task clears crop and restores the reading workspace
+PASS: Redaction tracks actual cover annotations
+PASS: Undo redaction clears export targets
+PASS: Redo redaction restores export targets
+PASS: Redacted export copy removes selectable text on covered pages
+PASS: Preparing a redacted copy preserves the editable original
+PASS: Form inspector writes the PDF widget and marks the document changed
+PASS: Unrelated text notifications do not dirty an unchanged form
+PASS: Save-and-close closes only after successful persistence
+PASS: Saved PDF reloads with pages and form data intact
+PASS: Generate encrypted test PDF
+PASS: Rejected save leaves its tab open
+PASS: Discarding a tab cancels pending autosave
+PASS: Ink uses annotation-local coordinates without doubling page origin
+PASS: Ink selection hits the visible stroke
+PASS: Empty space inside an ink bounding box is not a stroke hit
+PASS: Move updates real vector geometry before commit without incrementing document revision
+PASS: Escape cancellation restores exact stroke geometry and revision
+PASS: Resize transforms ink path coordinates, not only the annotation box
+PASS: A continuous geometry gesture creates one document revision
+PASS: Undo restores pre-resize ink paths
+PASS: Redo restores resized paths
+PASS: Existing ink width and opacity update live
+PASS: One undo restores the whole property gesture
+PASS: Multi-selection retains stable annotation references
+PASS: Moving a selected group transforms every selected stroke
+PASS: Lasso selects a long segment crossing the polygon
+PASS: Partial eraser splits a stroke into independently editable vector objects
+PASS: Erased segment is absent from remaining paths
+PASS: Partial erase undo restores the original annotation and exact path
+PASS: Partial erase redo restores both fragments
+PASS: Whole stroke eraser removes only the touched ink
+PASS: Whole stroke eraser undo retains unrelated objects
+PASS: Text content updates on the annotation before applying or saving
+PASS: Text font size, family and color are editable
+PASS: Text and style transaction undo restores content and font
+PASS: Realtime objects persist through the normal save pipeline
+PASS: Saved and reopened ink preserves path geometry
+PASS: Saved and reopened ink retains opacity and thickness
+PASS: Saved and reopened PDF retains Vietnamese text and font size
+PASS: Reopened text preserves its transparent background and foreground color
+PASS: Reopened ink is still editable
+PASS: Group delete undo restores exact annotation order
+PASS: Object geometry stays in PDF coordinates on rotated and cropped pages
+PASS: Signature paths are stored in annotation-local coordinates
+PASS: Raster rendering confirms actual transparent ink appearance
+PASS: Standard PDF appearance preserves opacity outside MoPDF after save
+PASS: Existing tCoreGraphics PDF has logged an error. Set environment variable "CG_PDF_VERBOSE" to learn more.
+ext becomes editable with preserved alignment
+PASS: Text opacity changes actual rendered glyphs
+PASS: FreeText transparency renders identically in a standard PDF reader after save
+PASS: Reopened transparent text remains editable with its saved opacity
+PASS: Regenerated text appearance matches its saved appearance without introducing a background
+PASS: Shape geometry, fill, width and opacity update on the page
+PASS: Save does not commit an incomplete pointer gesture
+PASS: Cancelling a shape move preserves committed style
+PASS: Moving text preserves its font and border-free frame
+PASS: Tab switch waits for native IME composition to finish
+PASS: Task switch preserves an active IME composition
+PASS: Tab switches normally after composition finishes
+PASS: Cold launch retains external PDFs until the workspace is ready
+PASS: Duplicate cold-launch events and hardlink aliases are queued once
+PASS: External open accepts local PDFs only
+PASS: Queued Finder files actively request one workspace without waiting for a Dock click
+PASS: Repeated early file events coalesce while the workspace attaches
+PASS: Ready workspace drains cold-launch files into separate tabs
+PASS: Empty file events do not activate or create a window
+PASS: Direct open reads the actual requested file without a hidden copy
+PASS: Each external tab retains its own pages and the latest file is displayed
+PASS: Direct-open source keeps the approved read-only protection
+PASS: Reopening the same external file selects its tab without reloading its reading position
+PASS: Hardlink external open reuses the existing document tab
+PASS: External events focus the receiving document window
+PASS: Opening into an existing workspace activates the app without creating another window
+PASS: Finder recreates a workspace after every document window has closed and drains all files
+PASS: Unsupported external requests do not create an empty document window
+PASS: A detached native window cannot consume a Finder file; a replacement workspace is requested
+PASS: Cold Finder presentation allows the automatic initial scene to attach
+PASS: The initial SwiftUI scene drains a cold file without an extra empty window
+PASS: A scene attaching after the last window closes prevents a duplicate fallback window
+PASS: Cold launch still requests a fallback scene if no automatic scene attaches
+PASS: A new external PDF opens only in the active workspace
+PASS: An already-open PDF returns to its original workspace instead of being broadcast
+PASS: Changing the active window changes the receiver for new external files
+PASS: A closed workspace no longer receives external files
+PASS: Same basenames in different directories remain separate documents
+PASS: External open accepts uppercase PDF extensions, Unicode and spaces
+PASS: Invalid external PDFs show an error without duplicating or losing valid tabs
+PASS: Encrypted direct-open fixture is prepared
+PASS: Encrypted external PDF keeps its own password prompt
+PASS: Unlocking an external PDF displays that file in its original tab
+PASS: Reopening a dirty working file preserves its model and unsaved annotations
+PASS: Opening the original after creating a working copy keeps both files in separate tabs
+PASS: External-open routing and working edits leave original bytes unchanged
+PASS: Opening after all windows close waits for the next workspace
+PASS: A new workspace displays the PDF requested while no window existed
+PASS: A nested external event is delivered in order without recursion or event loss
+PASS: Fast source open preserves all pages and source read-only permission
+PASS: Opening a source restores only the first reading page, not the whole PDF
+PASS: Jumping to a distant page prepares only that additional page
+PASS: A late-page text object retains live type, opacity and font after lazy restoration
+PASS: A late-page embedded image restores its editable bytes when the page is first read
+PASS: Repeated access does not restore or replace the same page objects again
+PASS: PDFView visible-page provider prepares pages without adding an input-blocking overlay
+PASS: On-demand outline includes destinations at the end of the PDF
+PASS: On-demand form enumeration includes late-page values
+PASS: On-demand redaction enumeration includes saved covered pages
+PASS: Lazy object restoration and metadata enumeration leave source bytes unchanged
+PASS: Reopening a document resets the preparation cache instead of scanning old pages
+PASS: A stale visible-page callback cannot prepare a page from the previous document
+PASS: Read caches invalidate when the document identity changes
+PASS: Read caches invalidate when document revision changes
+PASS: Creating a working copy preserves late-page forms and grants edit permission
+PASS: Lazy-read to working-copy transition preserves form undo
+PASS: Recognized working copies still initialize full edit snapshots when reopened
+PASS: Single metadata write links a new library item to the actual tab identity
+PASS: Refreshing an existing file preserves its library identity
+PASS: Open lookup returns the saved item without a pre-open metadata write
+PASS: Closing a tab releases its model
+PASS: Find command reveals sidebar search
+PASS: Repeated Find requests focus even when search is already open
+PASS: Sidebar search retains document search results
+PASS: Menu draw command enters contextual tools
+PASS: Switching from drawing to note clears the previous interaction
+PASS: Menu text command arms inline placement
+PASS: Menu rectangle command preserves shape placement
+PASS: Menu ellipse command preserves shape placement
+PASS: Menu image command opens the existing importer
+PASS: Menu lasso command preserves multi selection
+PASS: Menu eraser retains whole stroke mode
+PASS: Menu eraser retains segment mode
+PASS: Selection switches exclusively from other tools
+PASS: Menu highlight keeps text selection interaction
+PASS: Closing palette returns to an uncluttered reading state
+PASS: Annotation palette can reopen after closing
+PASS: Page management remains accessible through commands
+PASS: Read command exits the page grid
+PASS: Busy output blocks new editing interactions
+PASS: Menu and palette operations preserve original source bytes
+PASS: Unavailable document commands remain inert
+PASS: Empty tab bar reserves the new document action
+PASS: A single tab spans the flat tab bar
+PASS: Flat tabs share the width equally, like Finder and Safari
+PASS: Six documents can fit instead of a fixed three-tab limit
+PASS: Every tab narrows equally as documents are added
+PASS: Overflow includes the active document and counts every hidden tab
+PASS: Selecting either end reveals that complete tab
+PASS: Narrowest budget keeps a whole selected tab and both actions
+PASS: Widening the window reveals more whole tabs
+PASS: Transient invalid geometry never produces an invalid toolbar size
+PASS: Negative transient counts are sanitized
+PASS: Stale active index is clamped after closing a tab
+PASS: 2727 count/width/selection combinations preserve whole tabs, minimum widths, active visibility, and fixed actions
+PASS: Small inactive tabs preserve distinguishing numeric suffixes
+PASS: Wide tabs show the complete original filename
+PASS: Truncating decomposed Vietnamese preserves graphemes and suffix
+PASS: Displayed Unicode title stays inside its measured text budget
+PASS: Empty titles remain safe
+PASS: Invalid text budget has a bounded fallback
+PASS: Dragging the active tab to the end preserves its document and page
+PASS: Tab layout never truncates the actual Unicode document titles
+PASS: Native tab proposal 1 before 2 preserves selection and exact order
+PASS: Native tab proposal 1 after 2 preserves selection and exact order
+PASS: Native tab proposal 1 before 3 preserves selection and exact order
+PASS: Native tab proposal 1 after 3 preserves selection and exact order
+PASS: Native tab proposal 1 before 4 preserves selection and exact order
+PASS: Native tab proposal 1 after 4 preserves selection and exact order
+PASS: Native tab proposal 1 before 5 preserves selection and exact order
+PASS: Native tab proposal 1 after 5 preserves selection and exact order
+PASS: Native tab proposal 1 before 6 preserves selection and exact order
+PASS: Native tab proposal 1 after 6 preserves selection and exact order
+PASS: Native tab proposal 2 before 1 preserves selection and exact order
+PASS: Native tab proposal 2 after 1 preserves selection and exact order
+PASS: Native tab proposal 2 before 3 preserves selection and exact order
+PASS: Native tab proposal 2 after 3 preserves selection and exact order
+PASS: Native tab proposal 2 before 4 preserves selection and exact order
+PASS: Native tab proposal 2 after 4 preserves selection and exact order
+PASS: Native tab proposal 2 before 5 preserves selection and exact order
+PASS: Native tab proposal 2 after 5 preserves selection and exact order
+PASS: Native tab proposal 2 before 6 preserves selection and exact order
+PASS: Native tab proposal 2 after 6 preserves selection and exact order
+PASS: Native tab proposal 3 before 1 preserves selection and exact order
+PASS: Native tab proposal 3 after 1 preserves selection and exact order
+PASS: Native tab proposal 3 before 2 preserves selection and exact order
+PASS: Native tab proposal 3 after 2 preserves selection and exact order
+PASS: Native tab proposal 3 before 4 preserves selection and exact order
+PASS: Native tab proposal 3 after 4 preserves selection and exact order
+PASS: Native tab proposal 3 before 5 preserves selection and exact order
+PASS: Native tab proposal 3 after 5 preserves selection and exact order
+PASS: Native tab proposal 3 before 6 preserves selection and exact order
+PASS: Native tab proposal 3 after 6 preserves selection and exact order
+PASS: Native tab proposal 4 before 1 preserves selection and exact order
+PASS: Native tab proposal 4 after 1 preserves selection and exact order
+PASS: Native tab proposal 4 before 2 preserves selection and exact order
+PASS: Native tab proposal 4 after 2 preserves selection and exact order
+PASS: Native tab proposal 4 before 3 preserves selection and exact order
+PASS: Native tab proposal 4 after 3 preserves selection and exact order
+PASS: Native tab proposal 4 before 5 preserves selection and exact order
+PASS: Native tab proposal 4 after 5 preserves selection and exact order
+PASS: Native tab proposal 4 before 6 preserves selection and exact order
+PASS: Native tab proposal 4 after 6 preserves selection and exact order
+PASS: Native tab proposal 5 before 1 preserves selection and exact order
+PASS: Native tab proposal 5 after 1 preserves selection and exact order
+PASS: Native tab proposal 5 before 2 preserves selection and exact order
+PASS: Native tab proposal 5 after 2 preserves selection and exact order
+PASS: Native tab proposal 5 before 3 preserves selection and exact order
+PASS: Native tab proposal 5 after 3 preserves selection and exact order
+PASS: Native tab proposal 5 before 4 preserves selection and exact order
+PASS: Native tab proposal 5 after 4 preserves selection and exact order
+PASS: Native tab proposal 5 before 6 preserves selection and exact order
+PASS: Native tab proposal 5 after 6 preserves selection and exact order
+PASS: Native tab proposal 6 before 1 preserves selection and exact order
+PASS: Native tab proposal 6 after 1 preserves selection and exact order
+PASS: Native tab proposal 6 before 2 preserves selection and exact order
+PASS: Native tab proposal 6 after 2 preserves selection and exact order
+PASS: Native tab proposal 6 before 3 preserves selection and exact order
+PASS: Native tab proposal 6 after 3 preserves selection and exact order
+PASS: Native tab proposal 6 before 4 preserves selection and exact order
+PASS: Native tab proposal 6 after 4 preserves selection and exact order
+PASS: Native tab proposal 6 before 5 preserves selection and exact order
+PASS: Native tab proposal 6 after 5 preserves selection and exact order
+PASS: Tabs from a different window cannot reorder this workspace
+PASS: A closed source tab cannot be dropped at the end
+PASS: A stale drop target cannot silently move a tab to the end
+PASS: Dropping a tab on itself is inert
+PASS: The new-tab target places the dragged document at the end
+PASS: Hovering and cancelling a native reorder never change the model
+PASS: Dragging the dirty active tab preserves its document selection and reading page
+PASS: Reordering keeps unsaved PDF state and does not force an IME composition to finish
+PASS: Native reordering keeps Unicode filenames and source PDF bytes unchanged
+PASS: Diacritic-insensitive search finds both forms, each at its own position
+PASS: đ matches d in diacritic-insensitive search
+PASS: Tool shortcuts are inactive outside the Annotations task
+PASS: R chooses Rectangle while the PDF has focus
+PASS: Shift-E chooses the whole-stroke eraser
+PASS: Command shortcuts are not taken as tool keys
+PASS: Stroke smoothing removes jitter points, keeps endpoints and stays within 1 pt
+PASS: Undo restores a moved stroke in place without reordering the page
+PASS: Redo re-applies the stroke move
+PASS: Annotation menu lists every tool exactly once, in palette order
+PASS: Task submenu titles are distinct
+PASS: Each menu command label appears once (32 commands)
+PASS: Commands that duplicated a task or another item are gone
+PASS: Menu keyboard shortcuts do not clash (30 shortcuts)
+PASS: Menu tidy hides doubled and trailing separators without removing items
+PASS: Every menu label and shortcut help line has an English translation
+PASS: Reading subtitle shows the page and the read-only source
+PASS: Pages subtitle names the task and the selection count
+PASS: Annotate subtitle names the task and the working-copy state
+PASS: Sidebar offers three text tabs; search opens from the toolbar
+PASS: A small page pill replaces the status bar (build 54)
+PASS: The task switcher is gone
+PASS: Reading has no task bar; other tasks use a flat strip
+PASS: Home actions sit at the trailing edge, title on the left
+PASS: Glass uses the native effect on macOS 26+ and a material fallback before
+PASS: Preview-style window: sidebar beside the page area, native inspector (build 54)
+PASS: Tabs and task tools are flat strips, not glass capsules
+PASS: Find is a toolbar button that opens search in the sidebar, as in VieFinder
+PASS: Floating task tools drop labels instead of overflowing narrow windows
+PASS: The restore page is applied once the view is in a window and the flag clears
+PASS: PDFKit's scroll view is found for page tracking and overlay scrolling
+PASS: Scrolling reports the page under the viewport centre; the observer no longer depends on enclosingScrollView
+PASS: Home lists every recent document; start-action cards are gone (build 56)
+PASS: Continue-reading cards show a first-page preview and the page reached
+PASS: Dropping PDFs on the home page opens them; other files are ignored
+PASS: The old recent-files table is replaced by the home page
+PASS: Home toolbar finds opened documents and opens PDFs
+PASS: Home page labels have English translations
+PASS: The system draws the title and subtitle on home and documents
+PASS: No hand-drawn title: the window title is the native one
+PASS: The inspector shows document details with a state-coloured tile
+PASS: Toolbar controls keep the native size that fits the bar
+PASS: Flat 28 pt tabs across the full width from two documents, at least 110 pt each
+PASS: The inspector button sits at the trailing edge; annotation lives in the Tools menu
+PASS: Task tools sit in a strip under the tabs; the page area runs edge to edge
+PASS: Sidebar picker uses named icon segments in a 196 pt sidebar, never clipped
+PASS: Fit width leaves room for a visible scroller; an unneeded horizontal scroller hides
+PASS: The page pill is opaque enough to read over page text
+PASS: Standard unified toolbar with the visible system title, not the compact style
+PASS: A zoom pop-up names the current scale, like VieFinder's Workspace pop-up
+PASS: One page · two pages · page grid as a segmented control
+PASS: A labelled Tools menu holds annotation and the document tools
+PASS: Controls keep the system toolbar size and capsules
+PASS: No menu, toolbar or inspector entry for the 12 removed features
+PASS: Code for the removed features is gone
+PASS: The PDFium engine used only by content editing is no longer bundled
+PASS: Spotlight entries left by older builds are removed once
+PASS: No entry for comparison, batch, numbering, new window, library, favorites or processing history
+PASS: Code for the removed group-B features is gone
+PASS: Windows saved by older builds reopen as tabs of the one window
+PASS: File › Open Recent lists the ten most recent documents
+PASS: Previous tabs come back even when the app is opened with a PDF from Finder; that PDF stays last and selected
+PASS: Opening a moved recent file asks to locate it again
+PASS: Build 58: tabs, selection and page are saved as they change, not only at Quit
+PASS: Build 58: closing the window keeps its tabs for the next window and the next launch
+PASS: Saving still writes the document outline and keeps required/read-only flags of older fields
+ALL 321 CHECKS PASSED
+Fixtures: /tmp/mopdf-regression.ibzTEi

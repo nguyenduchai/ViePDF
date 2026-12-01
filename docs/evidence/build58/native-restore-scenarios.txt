@@ -1,0 +1,14 @@
+S1 ⌘Q rồi mở lại
+ trước {'tabs': ['01 Hồ ', '02 Hồ '], 'windows': ['02 Hồ ']}
+ phiên [2]
+ sau {'tabs': ['01 Hồ ', '02 Hồ '], 'windows': ['02 Hồ ']}
+S2 đóng cửa sổ (nút đỏ) rồi thoát, mở lại
+ sau đóng: chạy= True {'tabs': [], 'windows': []}
+ phiên [2]
+ sau {'tabs': ['01 Hồ ', '02 Hồ '], 'windows': ['02 Hồ ']}
+S3 đóng cửa sổ rồi bấm Dock
+ sau mở lại {'tabs': ['01 Hồ ', '02 Hồ '], 'windows': ['02 Hồ ']}
+S4 tắt đột ngột
+ trước {'tabs': ['01 Hồ ', '02 Hồ ', '03 Biê'], 'windows': ['03 Biê']}
+ phiên [3]
+ sau {'tabs': ['01 Hồ ', '02 Hồ ', '03 Biê'], 'windows': ['03 Biê']}

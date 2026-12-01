@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+# Xcode per-user state and build output
+xcuserdata/
+DerivedData/
+build/
+*.xcresult
+# Release packages live in dist/ (DMG, source ZIP, SHA-256); not versioned
+dist/
+__pycache__/

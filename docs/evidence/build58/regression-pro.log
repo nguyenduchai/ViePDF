@@ -1,0 +1,72 @@
+tests/ProPDFQA.swift:15:13: warning: initialization of immutable value 'fm' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]
+ 13 |         UserDefaults.standard.register(defaults: ["autosave": false])
+ 14 |         let root = URL(fileURLWithPath: ProcessInfo.processInfo.environment["MOPDF_DATA_DIRECTORY"]!)
+ 15 |         let fm = FileManager.default
+    |             `- warning: initialization of immutable value 'fm' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]
+ 16 |         var results: [Result] = []
+ 17 |         func check(_ condition: Bool, _ description: String) {
+
+[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>
+PASS [PRO001] Stored text detector finds direct PDF text
+PASS [PRO002] Stored text detector follows nested Form XObjects
+PASS [PRO003] Empty text operators do not prevent scan OCR
+PASS [PRO004] Choosing an image arms cursor placement without mutating PDF
+PASS [PRO005] Placed image is selected and resizable immediately
+PASS [PRO006] Live image draws expected pixels
+PASS [PRO007] Image insertion undo removes the embedded object
+PASS [PRO008] Image insertion redo restores the same object
+PASS [PRO009] Image moves with the realtime object editor
+PASS [PRO010] Image move undo restores geometry
+PASS [PRO011] Image resize changes editable bounds
+PASS [PRO012] Image resize undo restores dimensions
+PASS [PRO013] Image quarter-turn changes angle and frame
+PASS [PRO014] Rotation undo restores angle and frame
+PASS [PRO015] Rotation redo restores image orientation
+PASS [PRO016] Replace image updates embedded pixels
+PASS [PRO017] Replace undo restores the original pixels
+PASS [PRO018] Replace redo restores replacement pixels
+PASS [PRO019] Image opacity changes in realtime
+PASS [PRO020] Image marker and embedded pixels survive standard PDF serialization
+PASS [PRO021] Standard PDFKit reader renders image appearance without VioPDF subclass
+PASS [PRO022] VioPDF reopen restores editable image data and angle
+PASS [PRO023] Image opacity survives reopen
+PASS [PRO024] Reopened image remains movable
+PASS [PRO025] Malformed image rejects before document mutation
+PASS [PRO026] EXIF orientation is applied once to embedded pixels
+PASS [PRO027] Existing text widget is selectable and resizable
+PASS [PRO028] Existing checkbox widget is selectable and resizable
+PASS [PRO029] Existing radio widget is selectable and resizable
+PASS [PRO030] Existing dropdown widget is selectable and resizable
+PASS [PRO031] Form field moves with the common realtime editor
+PASS [PRO032] Radio group uses shared name and distinct export states
+PASS [PRO033] Radio selection is mutually exclusive while editing
+PASS [PRO034] Standard PDF reader restores distinct radio export names and selected state
+PASS [PRO035] Standard PDF reader keeps reopened radio group mutually exclusive
+PASS [PRO036] All authored widgets survive PDF save/reopen
+PASS [PRO037] Vietnamese field value survives save/reopen
+PASS [PRO038] Checkbox state survives save/reopen
+PASS [PRO039] Dropdown choices and selected value survive reopen
+PASS [PRO040] Reopened widget draws a visible border for empty/editable field
+PASS [PRO041] Saving reopened authored forms twice keeps five widgets and valid grouping
+PASS [PRO042] Saved PDF declares annotation-array Tab traversal order
+PASS [PRO043] Encrypted PDF export retains radio on-state appearances
+PASS [PRO044] Reopened text widget is a native editable AcroForm field
+PASS [PRO045] Scan fixture has no persisted text operators
+PASS [PRO046] Invisible OCR text is searchable and stored in the PDF stream
+PASS [PRO047] OCR preserves scan dimensions and background
+PASS [PRO048] Invisible text does not change rendered scan pixels
+PASS [PRO049] Saved/reopened OCR PDF supports standard PDF search
+PASS [PRO050] OCR selection lies over the recognized line
+PASS [PRO051] OCR retains crop, rotation and selectable text for 90° page
+PASS [PRO052] OCR retains crop, rotation and selectable text for 180° page
+PASS [PRO053] OCR retains crop, rotation and selectable text for 270° page
+PASS [PRO054] Vision produces real text and per-line bounding boxes
+PASS [PRO055] OCR review preparation leaves the original document unchanged
+PASS [PRO056] Corrected recognition text is used for invisible layer
+PASS [PRO057] OCR undo restores original scan page
+PASS [PRO058] OCR redo restores searchable page
+PASS [PRO059] Existing text layer is skipped to avoid duplicate OCR text
+PASS [PRO060] Stale OCR review cannot alter a changed document
+PASS [PRO061] Cancel searchable OCR publishes no partial layer
+RESULT: 61 PASS / 0 FAIL
+Evidence: /tmp/viopdf-pro.uKQ3sp

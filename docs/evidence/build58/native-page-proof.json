@@ -1,0 +1,15 @@
+{
+  "method": "Native editing events; navigate 4 to 5 to 4 to prove model commit before Finder routing",
+  "fixturePrefix": "01 ",
+  "page": "4",
+  "passed": true,
+  "trace": [
+    {
+      "attempt": 1,
+      "entered": "4",
+      "passed": true,
+      "afterPrevious": "4",
+      "afterNext": "5"
+    }
+  ]
+}

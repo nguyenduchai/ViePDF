@@ -1,0 +1,581 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		E028AA000000000000000001 /* DefaultPDFApplication.swift in Sources */ = {isa = PBXBuildFile; fileRef = E028AA000000000000000002 /* DefaultPDFApplication.swift */; };
+		568B61B74364868DAC71810D /* AppCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A3A83E69E30CE1B21C9B92B /* AppCommands.swift */; };
+		4544708A021C4AD048DE0973 /* MoPDFApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4F0A79C65E89350CAC04E4F /* MoPDFApp.swift */; };
+		CEAC15D3225D5A8B23018AE0 /* Notifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA53FFD93BF7F4275525B0C2 /* Notifications.swift */; };
+		1D6FE21A1B3797FA90E47FCF /* CropOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D625BD2C127CF373D63BE64D /* CropOverlayView.swift */; };
+		51490CE17C4735455ECF58CE /* InkOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 994FB4600B7C9D0AECC37789 /* InkOverlayView.swift */; };
+		87C2DE7DA8D4CA6647F5BF6E /* PDFDocumentSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60CC6FC37B2464FEF3FDEDA9 /* PDFDocumentSession.swift */; };
+		A3D9018A779028157968C6F2 /* PDFViewWrapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72CE66D0E4D48B2037F48C22 /* PDFViewWrapper.swift */; };
+		AD13E3A613FB89390115FE3B /* MoLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1A17943FADC3954A5C37D54 /* MoLog.swift */; };
+		FB92B2C89F6A728A5B3F4689 /* PDFError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D3981C131D92A9CFE506C6A /* PDFError.swift */; };
+		40A2E7E77A4266AC95ED102E /* AnnotationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2FD617BE8C5A221486DA6AC /* AnnotationService.swift */; };
+		FB927C273321209D80E6B203 /* CropService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7763207D2871F3D1E980920 /* CropService.swift */; };
+		CC9ACF9C605806365DA30724 /* DocumentProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BDFBD3651F1E75CC1A38D05 /* DocumentProcessor.swift */; };
+		F3007B74EB239B1EF6DC27DA /* FormService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C9706ED5D1E152B4DAAEE84 /* FormService.swift */; };
+		7B249A54DD3565E6633A9B4D /* LibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296A1649E21DBB3B5E7083E0 /* LibraryStore.swift */; };
+		56389FEC155B6E0640CB84C5 /* OCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A485E99358CC5ECA587BCDC /* OCRService.swift */; };
+		6F0434132D9D60D9669ABE9A /* OutlineService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0644C4F716CC7866A8D7CC5 /* OutlineService.swift */; };
+		5972E19554A7E2E0725BDA61 /* RedactionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A157DB6FE43500E96142FE9D /* RedactionService.swift */; };
+		C89DABA8CB946F8FF4AFA1DC /* SecurityService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90311184A7BA77EA9334053C /* SecurityService.swift */; };
+		F8AB0D5537582FB17F0CD982 /* SignatureStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AB0D5C1DEEDC6C893C665FE /* SignatureStore.swift */; };
+		353AC98286FB043F43D8FD3A /* ThumbnailCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A6667462262EB2D3B5C4789 /* ThumbnailCache.swift */; };
+		32C2DD9850919228806A0C80 /* AnnotationTool.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C6FA89FC5682C72D5ACEFE /* AnnotationTool.swift */; };
+		E16BCFE90ADA70A0F0AA0C48 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5ED9B6E633EB76E865883101 /* Models.swift */; };
+		FF3F36C13B590317407AA0C7 /* Reading.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14F8D0528672AB2032B976B4 /* Reading.swift */; };
+		BD3E376B5B467668B09965A1 /* UseCases.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58388B43D15DD636AC76E3ED /* UseCases.swift */; };
+		FB01264D9661A229A40702C0 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E4072BB94FBCEA5C2F20553 /* LibraryView.swift */; };
+		F12D4F696950857ACD5BE68E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D5115651ED60E6048AACA7A /* SettingsView.swift */; };
+		99BC46F370BB3E0EA0F93363 /* AnnotateToolbarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD60BE19D5C87B7B420612CE /* AnnotateToolbarView.swift */; };
+		7742EE8847FBE5BD1E3A9202 /* ExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C09543A56DFDBC29D7DAAA22 /* ExportView.swift */; };
+		233E8F30C45E4B7B7823C4D0 /* FormPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99B3505C1CA7340370F052E3 /* FormPanelView.swift */; };
+		28E054F51C296A6755C64B52 /* OCRPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5C4DA3EA51F6CCFE8B0A6ED /* OCRPanelView.swift */; };
+		255B68E1165A825EDD69733E /* PageEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C1BB9EE7A252DA32CF4C282 /* PageEditorView.swift */; };
+		CB3F3F7107145D432248C346 /* PageListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C1171BEC22C225B4D1F06F0 /* PageListView.swift */; };
+		0AA921EB9430220BCD30B7CA /* SignaturePadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22075744D57FAEFFC019118D /* SignaturePadView.swift */; };
+		5B4D03C5AAA153812673A060 /* ViewerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C3845CBFA94BF1C07BEB548 /* ViewerView.swift */; };
+		9544EBE08E85089B0CA34FA2 /* ViewerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4873CBF91F48FCEE6FC2BC1F /* ViewerViewModel.swift */; };
+		A77CD44CF3964F3431A8D961 /* ViePDF.icns in Resources */ = {isa = PBXBuildFile; fileRef = 6F74C96A100B8797F54E4BFB /* ViePDF.icns */; };
+		B4455E3F45A38DC98812D600 /* DocumentWorkspace.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83479DFB5E69C5983A75C2F6 /* DocumentWorkspace.swift */; };
+		FCB640EA8D3A39E9A07D41B8 /* PageGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 265481F14A8E5D09F41115F2 /* PageGridView.swift */; };
+		02D746950994FD77ACB0DC27 /* WorkspaceTaskToolbar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F5B2D7658D7D9F16DF345EA /* WorkspaceTaskToolbar.swift */; };
+		ACB01B89627A021C48410B92 /* DocumentInspectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1356063BE9C3B17F1508A2CE /* DocumentInspectorView.swift */; };
+		477CA0FEB6814F4AA525F267 /* ObjectEditing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D50B29383524B92B44E692F /* ObjectEditing.swift */; };
+		E2BF8B60DA3242B284E3604D /* RealtimeEditing.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF0AA39570664133B5EBBAEB /* RealtimeEditing.swift */; };
+		E030AA000000000000000001 /* PageOperations.swift in Sources */ = {isa = PBXBuildFile; fileRef = E030AA000000000000000002 /* PageOperations.swift */; };
+		E030AA000000000000000003 /* PageOperationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E030AA000000000000000004 /* PageOperationsView.swift */; };
+		E031AA000000000000000001 /* EditableObjects.swift in Sources */ = {isa = PBXBuildFile; fileRef = E031AA000000000000000002 /* EditableObjects.swift */; };
+		E031AA000000000000000005 /* SearchableOCR.swift in Sources */ = {isa = PBXBuildFile; fileRef = E031AA000000000000000006 /* SearchableOCR.swift */; };
+		E031AA000000000000000009 /* ProPDFEditing.swift in Sources */ = {isa = PBXBuildFile; fileRef = E031AA00000000000000000A /* ProPDFEditing.swift */; };
+		E031AA00000000000000000B /* ProPDFViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = E031AA00000000000000000C /* ProPDFViews.swift */; };
+		E031AA00000000000000000F /* FormPDFWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = E031AA000000000000000010 /* FormPDFWriter.swift */; };
+		9E9B879638A71288DCB0891F /* PDFCleanup.swift in Sources */ = {isa = PBXBuildFile; fileRef = A28DC362413BD04B4C21928A /* PDFCleanup.swift */; };
+		3FB7054D2FCF8645765D9864 /* OCRImagePreparation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51511B8D740BD4EAC48515F1 /* OCRImagePreparation.swift */; };
+		D443232496793ED67E4335A1 /* DocumentSafety.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AAA1BC5D5C03926CE98010E /* DocumentSafety.swift */; };
+		8A6F5A559E37D8937CBFE515 /* DocumentWorkflowEditing.swift in Sources */ = {isa = PBXBuildFile; fileRef = C07AA19FD1D6E19339221243 /* DocumentWorkflowEditing.swift */; };
+		263E214B0FC2B3202E6D548C /* ExternalPDFOpenRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6068392787D285291BA8FDF /* ExternalPDFOpenRouter.swift */; };
+		D09CDB18DB9C754BFF866556 /* DocumentTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0781E187A02ED0B10818B001 /* DocumentTabBar.swift */; };
+		05F29C625AD054CD4F1B4821 /* AppLocalization.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9F66318C9B1B5E1B479F6A6 /* AppLocalization.swift */; };
+		C46448FB6B619A52ABED261C /* AppPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9A78823A052FFE2220B0973 /* AppPreferences.swift */; };
+		A65F06A7B110AD07852D475E /* WorkspaceResumeStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54455A9E47BD6FF16A4A5363 /* WorkspaceResumeStore.swift */; };
+		D75FDAFE6B42EDFF029F745B /* Localization in Resources */ = {isa = PBXBuildFile; fileRef = 7371BBFF8F9FB6AFC7C95112 /* Localization */; };
+		9C095E52957B3A4027359ED8 /* en.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 3CFBBAF055ADB647C69700C3 /* en.lproj */; };
+		6A027FD46688C150C9FAE114 /* vi.lproj in Resources */ = {isa = PBXBuildFile; fileRef = EA5492B8755236CAC163FF75 /* vi.lproj */; };
+		CB8E928665391AC07E17B621 /* PDFTextMatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60402B23697A7DD9942F6759 /* PDFTextMatcher.swift */; };
+		ED107FC3F2C0C84D3D6E2C2B /* WorkspaceDesign.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDB14B9E0F1BBC2F6683602C /* WorkspaceDesign.swift */; };
+		CD30E8108FDBCEB0314EB16B /* WorkspaceToolbarA.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF6F0BC4E8AFEA969687E665 /* WorkspaceToolbarA.swift */; };
+		9E221898A08A1E416EFE854F /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF7E042806C86FEA921FEC2A /* HomeView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		E028AA000000000000000002 /* DefaultPDFApplication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultPDFApplication.swift; sourceTree = "<group>"; };
+		2A3A83E69E30CE1B21C9B92B /* AppCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCommands.swift; sourceTree = "<group>"; };
+		B4F0A79C65E89350CAC04E4F /* MoPDFApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoPDFApp.swift; sourceTree = "<group>"; };
+		BA53FFD93BF7F4275525B0C2 /* Notifications.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Notifications.swift; sourceTree = "<group>"; };
+		D625BD2C127CF373D63BE64D /* CropOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CropOverlayView.swift; sourceTree = "<group>"; };
+		994FB4600B7C9D0AECC37789 /* InkOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InkOverlayView.swift; sourceTree = "<group>"; };
+		60CC6FC37B2464FEF3FDEDA9 /* PDFDocumentSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFDocumentSession.swift; sourceTree = "<group>"; };
+		72CE66D0E4D48B2037F48C22 /* PDFViewWrapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFViewWrapper.swift; sourceTree = "<group>"; };
+		A1A17943FADC3954A5C37D54 /* MoLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoLog.swift; sourceTree = "<group>"; };
+		7D3981C131D92A9CFE506C6A /* PDFError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFError.swift; sourceTree = "<group>"; };
+		A2FD617BE8C5A221486DA6AC /* AnnotationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnnotationService.swift; sourceTree = "<group>"; };
+		E7763207D2871F3D1E980920 /* CropService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CropService.swift; sourceTree = "<group>"; };
+		7BDFBD3651F1E75CC1A38D05 /* DocumentProcessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentProcessor.swift; sourceTree = "<group>"; };
+		6C9706ED5D1E152B4DAAEE84 /* FormService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormService.swift; sourceTree = "<group>"; };
+		296A1649E21DBB3B5E7083E0 /* LibraryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryStore.swift; sourceTree = "<group>"; };
+		3A485E99358CC5ECA587BCDC /* OCRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRService.swift; sourceTree = "<group>"; };
+		F0644C4F716CC7866A8D7CC5 /* OutlineService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineService.swift; sourceTree = "<group>"; };
+		A157DB6FE43500E96142FE9D /* RedactionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RedactionService.swift; sourceTree = "<group>"; };
+		90311184A7BA77EA9334053C /* SecurityService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecurityService.swift; sourceTree = "<group>"; };
+		1AB0D5C1DEEDC6C893C665FE /* SignatureStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignatureStore.swift; sourceTree = "<group>"; };
+		0A6667462262EB2D3B5C4789 /* ThumbnailCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThumbnailCache.swift; sourceTree = "<group>"; };
+		D8C6FA89FC5682C72D5ACEFE /* AnnotationTool.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnnotationTool.swift; sourceTree = "<group>"; };
+		5ED9B6E633EB76E865883101 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		14F8D0528672AB2032B976B4 /* Reading.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Reading.swift; sourceTree = "<group>"; };
+		58388B43D15DD636AC76E3ED /* UseCases.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UseCases.swift; sourceTree = "<group>"; };
+		8E4072BB94FBCEA5C2F20553 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		5D5115651ED60E6048AACA7A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		FD60BE19D5C87B7B420612CE /* AnnotateToolbarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnnotateToolbarView.swift; sourceTree = "<group>"; };
+		C09543A56DFDBC29D7DAAA22 /* ExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportView.swift; sourceTree = "<group>"; };
+		99B3505C1CA7340370F052E3 /* FormPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormPanelView.swift; sourceTree = "<group>"; };
+		E5C4DA3EA51F6CCFE8B0A6ED /* OCRPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRPanelView.swift; sourceTree = "<group>"; };
+		6C1BB9EE7A252DA32CF4C282 /* PageEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageEditorView.swift; sourceTree = "<group>"; };
+		8C1171BEC22C225B4D1F06F0 /* PageListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageListView.swift; sourceTree = "<group>"; };
+		22075744D57FAEFFC019118D /* SignaturePadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignaturePadView.swift; sourceTree = "<group>"; };
+		1C3845CBFA94BF1C07BEB548 /* ViewerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewerView.swift; sourceTree = "<group>"; };
+		4873CBF91F48FCEE6FC2BC1F /* ViewerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewerViewModel.swift; sourceTree = "<group>"; };
+		6F74C96A100B8797F54E4BFB /* ViePDF.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = ViePDF.icns; sourceTree = "<group>"; };
+		A02FE8300330FAA7E137E214 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7C87DE9BE4B7CA60BA012C99 /* ViePDF.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ViePDF.entitlements; sourceTree = "<group>"; };
+		A21AA1CC656D9EE91B82B2B9 /* ViePDF.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ViePDF.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		83479DFB5E69C5983A75C2F6 /* DocumentWorkspace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentWorkspace.swift; sourceTree = "<group>"; };
+		265481F14A8E5D09F41115F2 /* PageGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageGridView.swift; sourceTree = "<group>"; };
+		6F5B2D7658D7D9F16DF345EA /* WorkspaceTaskToolbar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceTaskToolbar.swift; sourceTree = "<group>"; };
+		1356063BE9C3B17F1508A2CE /* DocumentInspectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentInspectorView.swift; sourceTree = "<group>"; };
+		6D50B29383524B92B44E692F /* ObjectEditing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObjectEditing.swift; sourceTree = "<group>"; };
+		EF0AA39570664133B5EBBAEB /* RealtimeEditing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealtimeEditing.swift; sourceTree = "<group>"; };
+		E030AA000000000000000002 /* PageOperations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageOperations.swift; sourceTree = "<group>"; };
+		E030AA000000000000000004 /* PageOperationsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageOperationsView.swift; sourceTree = "<group>"; };
+		E031AA000000000000000002 /* EditableObjects.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditableObjects.swift; sourceTree = "<group>"; };
+		E031AA000000000000000006 /* SearchableOCR.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchableOCR.swift; sourceTree = "<group>"; };
+		E031AA00000000000000000A /* ProPDFEditing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProPDFEditing.swift; sourceTree = "<group>"; };
+		E031AA00000000000000000C /* ProPDFViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProPDFViews.swift; sourceTree = "<group>"; };
+		E031AA000000000000000010 /* FormPDFWriter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormPDFWriter.swift; sourceTree = "<group>"; };
+		A28DC362413BD04B4C21928A /* PDFCleanup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ViePDF/Sources/Data/PDFCleanup.swift"; sourceTree = SOURCE_ROOT; };
+		51511B8D740BD4EAC48515F1 /* OCRImagePreparation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ViePDF/Sources/Data/OCRImagePreparation.swift"; sourceTree = SOURCE_ROOT; };
+		2AAA1BC5D5C03926CE98010E /* DocumentSafety.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ViePDF/Sources/Data/DocumentSafety.swift"; sourceTree = SOURCE_ROOT; };
+		C07AA19FD1D6E19339221243 /* DocumentWorkflowEditing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ViePDF/Sources/Features/Viewer/DocumentWorkflowEditing.swift"; sourceTree = SOURCE_ROOT; };
+		A6068392787D285291BA8FDF /* ExternalPDFOpenRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ViePDF/Sources/App/ExternalPDFOpenRouter.swift"; sourceTree = SOURCE_ROOT; };
+		0781E187A02ED0B10818B001 /* DocumentTabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ViePDF/Sources/Features/Library/DocumentTabBar.swift"; sourceTree = SOURCE_ROOT; };
+		F9F66318C9B1B5E1B479F6A6 /* AppLocalization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ViePDF/Sources/Core/AppLocalization.swift"; sourceTree = SOURCE_ROOT; };
+		D9A78823A052FFE2220B0973 /* AppPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ViePDF/Sources/Core/AppPreferences.swift"; sourceTree = SOURCE_ROOT; };
+		54455A9E47BD6FF16A4A5363 /* WorkspaceResumeStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ViePDF/Sources/Features/Library/WorkspaceResumeStore.swift"; sourceTree = SOURCE_ROOT; };
+		7371BBFF8F9FB6AFC7C95112 /* Localization */ = {isa = PBXFileReference; lastKnownFileType = folder; path = "ViePDF/Resources/Localization"; sourceTree = SOURCE_ROOT; };
+		3CFBBAF055ADB647C69700C3 /* en.lproj */ = {isa = PBXFileReference; lastKnownFileType = folder; path = "ViePDF/Resources/en.lproj"; sourceTree = SOURCE_ROOT; };
+		EA5492B8755236CAC163FF75 /* vi.lproj */ = {isa = PBXFileReference; lastKnownFileType = folder; path = "ViePDF/Resources/vi.lproj"; sourceTree = SOURCE_ROOT; };
+		60402B23697A7DD9942F6759 /* PDFTextMatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ViePDF/Sources/Data/PDFTextMatcher.swift"; sourceTree = SOURCE_ROOT; };
+		CDB14B9E0F1BBC2F6683602C /* WorkspaceDesign.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ViePDF/Sources/Features/Viewer/WorkspaceDesign.swift"; sourceTree = SOURCE_ROOT; };
+		DF6F0BC4E8AFEA969687E665 /* WorkspaceToolbarA.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ViePDF/Sources/Features/Viewer/WorkspaceToolbarA.swift"; sourceTree = SOURCE_ROOT; };
+		BF7E042806C86FEA921FEC2A /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ViePDF/Sources/Features/Library/HomeView.swift"; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0B0EAC1C67A2F2EB9E6EB6F7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA0596BBDB4DCC95D5D4F10C = {
+			isa = PBXGroup;
+			children = (
+				BF7E042806C86FEA921FEC2A /* HomeView.swift */,
+				DF6F0BC4E8AFEA969687E665 /* WorkspaceToolbarA.swift */,
+				CDB14B9E0F1BBC2F6683602C /* WorkspaceDesign.swift */,
+				60402B23697A7DD9942F6759 /* PDFTextMatcher.swift */,
+				EA5492B8755236CAC163FF75 /* vi.lproj */,
+				3CFBBAF055ADB647C69700C3 /* en.lproj */,
+				7371BBFF8F9FB6AFC7C95112 /* Localization */,
+				54455A9E47BD6FF16A4A5363 /* WorkspaceResumeStore.swift */,
+				D9A78823A052FFE2220B0973 /* AppPreferences.swift */,
+				F9F66318C9B1B5E1B479F6A6 /* AppLocalization.swift */,
+				0781E187A02ED0B10818B001 /* DocumentTabBar.swift */,
+				A6068392787D285291BA8FDF /* ExternalPDFOpenRouter.swift */,
+				C07AA19FD1D6E19339221243 /* DocumentWorkflowEditing.swift */,
+				2AAA1BC5D5C03926CE98010E /* DocumentSafety.swift */,
+				51511B8D740BD4EAC48515F1 /* OCRImagePreparation.swift */,
+				A28DC362413BD04B4C21928A /* PDFCleanup.swift */,
+				26AB89367257E05E4E1D4246 /* ViePDF */,
+				AE7805B56D1DCAFAA071416F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		26AB89367257E05E4E1D4246 /* ViePDF */ = {
+			isa = PBXGroup;
+			children = (
+				A02FE8300330FAA7E137E214 /* Info.plist */,
+				7C87DE9BE4B7CA60BA012C99 /* ViePDF.entitlements */,
+				6F74C96A100B8797F54E4BFB /* ViePDF.icns */,
+				92A852FC68567935B86FA4E9 /* Sources */,
+			);
+			path = ViePDF;
+			sourceTree = "<group>";
+		};
+		92A852FC68567935B86FA4E9 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				AEC5C2B4213CBF9E8AC3A607 /* App */,
+				8C88704FA1B003227C2F7949 /* Core */,
+				2CF8A268E401E3502B709273 /* Data */,
+				BC828BFB9E7C92674E163B2F /* Domain */,
+				69AA52320A29D063A2322331 /* Features */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		AEC5C2B4213CBF9E8AC3A607 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				2A3A83E69E30CE1B21C9B92B /* AppCommands.swift */,
+				B4F0A79C65E89350CAC04E4F /* MoPDFApp.swift */,
+				BA53FFD93BF7F4275525B0C2 /* Notifications.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		8C88704FA1B003227C2F7949 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				A1A17943FADC3954A5C37D54 /* MoLog.swift */,
+				7D3981C131D92A9CFE506C6A /* PDFError.swift */,
+				A83C4B18E930E4E21FD996FE /* Bridge */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		A83C4B18E930E4E21FD996FE /* Bridge */ = {
+			isa = PBXGroup;
+			children = (
+				D625BD2C127CF373D63BE64D /* CropOverlayView.swift */,
+				994FB4600B7C9D0AECC37789 /* InkOverlayView.swift */,
+				60CC6FC37B2464FEF3FDEDA9 /* PDFDocumentSession.swift */,
+				72CE66D0E4D48B2037F48C22 /* PDFViewWrapper.swift */,
+			);
+			path = Bridge;
+			sourceTree = "<group>";
+		};
+		2CF8A268E401E3502B709273 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				E031AA000000000000000010 /* FormPDFWriter.swift */,
+				E030AA000000000000000002 /* PageOperations.swift */,
+				E031AA000000000000000006 /* SearchableOCR.swift */,
+				E031AA000000000000000002 /* EditableObjects.swift */,
+				A2FD617BE8C5A221486DA6AC /* AnnotationService.swift */,
+				E7763207D2871F3D1E980920 /* CropService.swift */,
+				7BDFBD3651F1E75CC1A38D05 /* DocumentProcessor.swift */,
+				6C9706ED5D1E152B4DAAEE84 /* FormService.swift */,
+				296A1649E21DBB3B5E7083E0 /* LibraryStore.swift */,
+				3A485E99358CC5ECA587BCDC /* OCRService.swift */,
+				F0644C4F716CC7866A8D7CC5 /* OutlineService.swift */,
+				A157DB6FE43500E96142FE9D /* RedactionService.swift */,
+				90311184A7BA77EA9334053C /* SecurityService.swift */,
+				1AB0D5C1DEEDC6C893C665FE /* SignatureStore.swift */,
+				0A6667462262EB2D3B5C4789 /* ThumbnailCache.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		BC828BFB9E7C92674E163B2F /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				6D50B29383524B92B44E692F /* ObjectEditing.swift */,
+				D8C6FA89FC5682C72D5ACEFE /* AnnotationTool.swift */,
+				5ED9B6E633EB76E865883101 /* Models.swift */,
+				14F8D0528672AB2032B976B4 /* Reading.swift */,
+				58388B43D15DD636AC76E3ED /* UseCases.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		69AA52320A29D063A2322331 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				D22C301DEB9D2368187225A7 /* Library */,
+				4EC690E3CAA01518718415EB /* Settings */,
+				38F278932ACCF5A2CFC6064D /* Viewer */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		D22C301DEB9D2368187225A7 /* Library */ = {
+			isa = PBXGroup;
+			children = (
+				83479DFB5E69C5983A75C2F6 /* DocumentWorkspace.swift */,
+				8E4072BB94FBCEA5C2F20553 /* LibraryView.swift */,
+			);
+			path = Library;
+			sourceTree = "<group>";
+		};
+		4EC690E3CAA01518718415EB /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				E028AA000000000000000002 /* DefaultPDFApplication.swift */,
+				5D5115651ED60E6048AACA7A /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		38F278932ACCF5A2CFC6064D /* Viewer */ = {
+			isa = PBXGroup;
+			children = (
+				E030AA000000000000000004 /* PageOperationsView.swift */,
+				E031AA00000000000000000C /* ProPDFViews.swift */,
+				E031AA00000000000000000A /* ProPDFEditing.swift */,
+				EF0AA39570664133B5EBBAEB /* RealtimeEditing.swift */,
+				1356063BE9C3B17F1508A2CE /* DocumentInspectorView.swift */,
+				6F5B2D7658D7D9F16DF345EA /* WorkspaceTaskToolbar.swift */,
+				265481F14A8E5D09F41115F2 /* PageGridView.swift */,
+				FD60BE19D5C87B7B420612CE /* AnnotateToolbarView.swift */,
+				C09543A56DFDBC29D7DAAA22 /* ExportView.swift */,
+				99B3505C1CA7340370F052E3 /* FormPanelView.swift */,
+				E5C4DA3EA51F6CCFE8B0A6ED /* OCRPanelView.swift */,
+				6C1BB9EE7A252DA32CF4C282 /* PageEditorView.swift */,
+				8C1171BEC22C225B4D1F06F0 /* PageListView.swift */,
+				22075744D57FAEFFC019118D /* SignaturePadView.swift */,
+				1C3845CBFA94BF1C07BEB548 /* ViewerView.swift */,
+				4873CBF91F48FCEE6FC2BC1F /* ViewerViewModel.swift */,
+			);
+			path = Viewer;
+			sourceTree = "<group>";
+		};
+		AE7805B56D1DCAFAA071416F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A21AA1CC656D9EE91B82B2B9 /* ViePDF.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9B4BBB5AB6900031A2A78CE3 /* ViePDF */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EC13BF37FE5C1F6F076ED714 /* Build configuration list for PBXNativeTarget "ViePDF" */;
+			buildPhases = (
+				9261F04E014268C1FB6C1C5E /* Sources */,
+				0B0EAC1C67A2F2EB9E6EB6F7 /* Frameworks */,
+				B04831CC372489EBF0287850 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ViePDF;
+			productName = ViePDF;
+			productReference = A21AA1CC656D9EE91B82B2B9 /* ViePDF.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DAFBE8BEA677734130A2B0F9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					9B4BBB5AB6900031A2A78CE3 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+				};
+			};
+			buildConfigurationList = 570D7009BA7F70200C648A59 /* Build configuration list for PBXProject "ViePDF" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				vi,
+				en,
+				Base,
+			);
+			mainGroup = AA0596BBDB4DCC95D5D4F10C;
+			productRefGroup = AE7805B56D1DCAFAA071416F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9B4BBB5AB6900031A2A78CE3 /* ViePDF */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B04831CC372489EBF0287850 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6A027FD46688C150C9FAE114 /* vi.lproj in Resources */,
+				9C095E52957B3A4027359ED8 /* en.lproj in Resources */,
+				D75FDAFE6B42EDFF029F745B /* Localization in Resources */,
+				A77CD44CF3964F3431A8D961 /* ViePDF.icns in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9261F04E014268C1FB6C1C5E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9E221898A08A1E416EFE854F /* HomeView.swift in Sources */,
+				CD30E8108FDBCEB0314EB16B /* WorkspaceToolbarA.swift in Sources */,
+				ED107FC3F2C0C84D3D6E2C2B /* WorkspaceDesign.swift in Sources */,
+				CB8E928665391AC07E17B621 /* PDFTextMatcher.swift in Sources */,
+				A65F06A7B110AD07852D475E /* WorkspaceResumeStore.swift in Sources */,
+				C46448FB6B619A52ABED261C /* AppPreferences.swift in Sources */,
+				05F29C625AD054CD4F1B4821 /* AppLocalization.swift in Sources */,
+				D09CDB18DB9C754BFF866556 /* DocumentTabBar.swift in Sources */,
+				263E214B0FC2B3202E6D548C /* ExternalPDFOpenRouter.swift in Sources */,
+				8A6F5A559E37D8937CBFE515 /* DocumentWorkflowEditing.swift in Sources */,
+				D443232496793ED67E4335A1 /* DocumentSafety.swift in Sources */,
+				3FB7054D2FCF8645765D9864 /* OCRImagePreparation.swift in Sources */,
+				9E9B879638A71288DCB0891F /* PDFCleanup.swift in Sources */,
+				E030AA000000000000000003 /* PageOperationsView.swift in Sources */,
+				E031AA00000000000000000F /* FormPDFWriter.swift in Sources */,
+				E030AA000000000000000001 /* PageOperations.swift in Sources */,
+				E031AA00000000000000000B /* ProPDFViews.swift in Sources */,
+				E031AA000000000000000009 /* ProPDFEditing.swift in Sources */,
+				E031AA000000000000000005 /* SearchableOCR.swift in Sources */,
+				E031AA000000000000000001 /* EditableObjects.swift in Sources */,
+				E028AA000000000000000001 /* DefaultPDFApplication.swift in Sources */,
+				E2BF8B60DA3242B284E3604D /* RealtimeEditing.swift in Sources */,
+				477CA0FEB6814F4AA525F267 /* ObjectEditing.swift in Sources */,
+				ACB01B89627A021C48410B92 /* DocumentInspectorView.swift in Sources */,
+				02D746950994FD77ACB0DC27 /* WorkspaceTaskToolbar.swift in Sources */,
+				FCB640EA8D3A39E9A07D41B8 /* PageGridView.swift in Sources */,
+				B4455E3F45A38DC98812D600 /* DocumentWorkspace.swift in Sources */,
+				568B61B74364868DAC71810D /* AppCommands.swift in Sources */,
+				4544708A021C4AD048DE0973 /* MoPDFApp.swift in Sources */,
+				CEAC15D3225D5A8B23018AE0 /* Notifications.swift in Sources */,
+				1D6FE21A1B3797FA90E47FCF /* CropOverlayView.swift in Sources */,
+				51490CE17C4735455ECF58CE /* InkOverlayView.swift in Sources */,
+				87C2DE7DA8D4CA6647F5BF6E /* PDFDocumentSession.swift in Sources */,
+				A3D9018A779028157968C6F2 /* PDFViewWrapper.swift in Sources */,
+				AD13E3A613FB89390115FE3B /* MoLog.swift in Sources */,
+				FB92B2C89F6A728A5B3F4689 /* PDFError.swift in Sources */,
+				40A2E7E77A4266AC95ED102E /* AnnotationService.swift in Sources */,
+				FB927C273321209D80E6B203 /* CropService.swift in Sources */,
+				CC9ACF9C605806365DA30724 /* DocumentProcessor.swift in Sources */,
+				F3007B74EB239B1EF6DC27DA /* FormService.swift in Sources */,
+				7B249A54DD3565E6633A9B4D /* LibraryStore.swift in Sources */,
+				56389FEC155B6E0640CB84C5 /* OCRService.swift in Sources */,
+				6F0434132D9D60D9669ABE9A /* OutlineService.swift in Sources */,
+				5972E19554A7E2E0725BDA61 /* RedactionService.swift in Sources */,
+				C89DABA8CB946F8FF4AFA1DC /* SecurityService.swift in Sources */,
+				F8AB0D5537582FB17F0CD982 /* SignatureStore.swift in Sources */,
+				353AC98286FB043F43D8FD3A /* ThumbnailCache.swift in Sources */,
+				32C2DD9850919228806A0C80 /* AnnotationTool.swift in Sources */,
+				E16BCFE90ADA70A0F0AA0C48 /* Models.swift in Sources */,
+				FF3F36C13B590317407AA0C7 /* Reading.swift in Sources */,
+				BD3E376B5B467668B09965A1 /* UseCases.swift in Sources */,
+				FB01264D9661A229A40702C0 /* LibraryView.swift in Sources */,
+				F12D4F696950857ACD5BE68E /* SettingsView.swift in Sources */,
+				99BC46F370BB3E0EA0F93363 /* AnnotateToolbarView.swift in Sources */,
+				7742EE8847FBE5BD1E3A9202 /* ExportView.swift in Sources */,
+				233E8F30C45E4B7B7823C4D0 /* FormPanelView.swift in Sources */,
+				28E054F51C296A6755C64B52 /* OCRPanelView.swift in Sources */,
+				255B68E1165A825EDD69733E /* PageEditorView.swift in Sources */,
+				CB3F3F7107145D432248C346 /* PageListView.swift in Sources */,
+				0AA921EB9430220BCD30B7CA /* SignaturePadView.swift in Sources */,
+				5B4D03C5AAA153812673A060 /* ViewerView.swift in Sources */,
+				9544EBE08E85089B0CA34FA2 /* ViewerViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		F04B4B5562559BB2A5B5B000 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+			};
+		414AB3D5E965BDFACD3FB6D5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+			};
+		BFFE1A83014972F8DB9ABB24 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT = YES;
+				CODE_SIGN_ENTITLEMENTS = "ViePDF/ViePDF.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 58;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "ViePDF/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.local.mopdf";
+				PRODUCT_MODULE_NAME = MoPDF;
+				PRODUCT_NAME = ViePDF;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+			};
+		C63E6D98610A0A16B3B0A957 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT = YES;
+				CODE_SIGN_ENTITLEMENTS = "ViePDF/ViePDF.entitlements";
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 58;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "ViePDF/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.local.mopdf";
+				PRODUCT_MODULE_NAME = MoPDF;
+				PRODUCT_NAME = ViePDF;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+			};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		570D7009BA7F70200C648A59 /* Build configuration list for PBXProject "ViePDF" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F04B4B5562559BB2A5B5B000 /* Debug */,
+				414AB3D5E965BDFACD3FB6D5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EC13BF37FE5C1F6F076ED714 /* Build configuration list for PBXNativeTarget "ViePDF" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BFFE1A83014972F8DB9ABB24 /* Debug */,
+				C63E6D98610A0A16B3B0A957 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = DAFBE8BEA677734130A2B0F9 /* Project object */;
+}

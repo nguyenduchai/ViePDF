@@ -1,0 +1,29 @@
+tests/AdvancedPDFQA.swift:14:13: warning: initialization of immutable value 'fm' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]
+ 12 |         UserDefaults.standard.register(defaults: ["autosave": false])
+ 13 |         let root = URL(fileURLWithPath: ProcessInfo.processInfo.environment["MOPDF_DATA_DIRECTORY"]!)
+ 14 |         let fm = FileManager.default
+    |             `- warning: initialization of immutable value 'fm' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]
+ 15 |         var results: [Result] = []
+ 16 |         func check(_ condition: Bool, _ detail: String) {
+
+[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>
+PASS [ADV001] Batch OCR recognizes scan, skips persisted text and reports pages without recognized text
+PASS [ADV002] Batch OCR operates on an isolated document
+PASS [ADV003] Batch OCR creates persisted searchable text
+PASS [ADV004] Invisible batch OCR preserves the exact scan background pixels
+PASS [ADV005] Batch OCR preserves document metadata
+PASS [ADV006] Batch OCR remaps nested outline destinations and zoom after replacing pages
+PASS [ADV007] Internal links on replaced pages retain their destination
+PASS [ADV008] External links survive OCR page replacement
+PASS [ADV009] OCR progress advances per page to completion
+PASS [ADV010] Saved batch OCR remains searchable on reopen
+PASS [ADV011] Editable AcroForm values survive batch OCR and save
+PASS [ADV012] Saved outline points to the OCR replacement page
+PASS [ADV013] Mid-document OCR cancellation aborts without altering source
+PASS [ADV014] Locked PDF is rejected by OCR service
+PASS [ADV015] Vietnamese/English batch OCR recognizes the controlled Vietnamese sample
+PASS [ADV016] Working copy of encrypted PDF retains editable form values without retaining encryption
+PASS [ADV017] Oversized OCR file rejects before processing pages
+PASS [ADV018] OCR replacement retains two radio buttons and one selected value after save
+RESULT: 18 PASS / 0 FAIL
+Evidence: /tmp/viopdf-advanced.ouY3QZ

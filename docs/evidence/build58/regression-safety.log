@@ -1,0 +1,99 @@
+PASS S001 Five primary tasks match the frozen scope
+PASS S002 Form design has no primary task tab
+PASS S003 Opening a source permits reading but not editing
+PASS S004 Intake retains original SHA-256 and path
+PASS S005 Intake does not create an editing record or dirty state
+PASS S006 Read-only sources remain searchable
+PASS S007 Read-only handlers reject highlighting, rotation, deletion and insertion
+PASS S008 Read-only source cannot arm placement or signature tools
+PASS S009 Read-only form setters and clear-all preserve original values
+PASS S010 Direct object editing handlers also enforce source permission
+PASS S011 Source object colour, border, fill and opacity cannot be changed through the direct style handler
+PASS S012 Source rejects stroke and redaction mutations
+PASS S013 Cmd-S model save has no source write path
+PASS S014 Session refuses save over original
+PASS S015 PDF writer refuses registered original
+PASS S016 Writer rejects original alias Alias.pdf
+PASS S017 Writer rejects original alias Hardlink.pdf
+PASS S018 Writer rejects original alias Nguon.pdf
+PASS S019 All raw-data exports reject Nguon.pdf
+PASS S020 All raw-data exports reject Alias.pdf
+PASS S021 All raw-data exports reject Hardlink.pdf
+PASS S022 Source stays byte-identical with autosave enabled
+PASS S023 Working copy refuses an existing destination
+PASS S024 Rejected copy preserves unrelated destination bytes
+PASS S025 Working copy refuses a source symlink
+PASS S026 Working copy refuses a source hardlink
+PASS S027 Working copy refuses missing parent
+PASS S028 Creating a working copy enables editing on the new path
+PASS S029 Working copy starts byte-identical including form, metadata and encryption flags
+PASS S030 Working copy retains the original source reference
+PASS S031 Copy creation records source and working SHA-256 and creation time
+PASS S032 No processing history is recorded (removed in build 56)
+PASS S033 Export cannot overwrite the current working PDF
+PASS S034 Working session still refuses original overwrite
+PASS S035 Working copy edits pages immediately
+PASS S036 Working-copy undo restores page geometry
+PASS S037 Working-copy redo restores page geometry
+PASS S038 Realtime placement remains available on working copies
+PASS S039 Save persists the working copy only
+PASS S040 Edit/undo/redo/save keeps original bytes intact
+PASS S041 Persisted working hash matches file bytes
+PASS S042 Edits and saves add no processing history
+PASS S043 Reopening a recognized working copy restores edit permission and provenance
+PASS S044 Saved geometry and realtime text reopen correctly
+PASS S045 Export writes the file and leaves the working record unchanged
+PASS S046 A sharing export does not silently become an editable working copy
+PASS S047 Read-only source can export a separate file
+PASS S048 Externally changed source refuses stale working-copy creation
+PASS S049 Stale-copy rejection leaves no output or edit permission
+PASS S050 Working hash mismatch falls back to read-only with an explanation
+PASS S051 Corrupt processing record keeps PDF readable but does not grant write permission
+PASS S052 Locked source disables read-work and edit-work
+PASS S053 Unlocking permits reading without granting source edit permission
+PASS S054 Creating an encrypted working copy retains encryption and the unlocked session
+PASS S055 Encrypted copy initially preserves original bytes
+PASS S056 Saving encrypted working copy preserves encrypted original
+PASS S057 Working save retains the source user password
+PASS S058 Redacted sharing PDF has all pages and no selectable text
+PASS S059 Sharing PDF contains no widgets or removable cover annotations
+PASS S060 Sharing PDF removes original outlines and metadata
+PASS S061 Sharing preparation leaves the working source editable with cover markers
+PASS S062 Redaction preparation leaves original source hash intact
+PASS S063 Stale redaction targets reject
+PASS S064 Cancelled sharing preparation rejects before publishing output
+PASS S065 Export to missing folder fails
+PASS S066 Image export chooses a new name instead of overwriting existing images
+PASS S067 Existing output image remains byte-identical
+PASS S068 Newly named image output decodes correctly
+PASS S069 Working-copy creation rejects unavailable processing storage
+PASS S070 Failed record creation removes only its new copy and leaves the source read-only
+PASS S071 Export still writes the file when record storage is unavailable
+PASS S072 Working save explicitly reports processing-record persistence failure
+PASS S073 Reopening after a failed hash update fails safely to read-only
+PASS S074 A new working copy after storage recovery records its correct checksum
+PASS S075 Encrypted working copy requires password after reopen
+PASS S076 Unlocking a recognized encrypted working copy restores edit permission
+PASS S077 Autosave persists a working-copy edit
+PASS S078 Working autosave preserves original source checksum
+PASS S079 Autosave updates the recorded working hash
+PASS S080 Manual save refuses an externally modified working file without opening a fallback save dialog
+PASS S081 Refused stale save preserves the external working-file bytes
+PASS S082 A stale second session cannot overwrite the first session
+PASS S083 Concurrent-session conflict preserves the successfully saved first version
+PASS S084 Read-only compression prepares a full preview before any save panel
+PASS S085 Compression preview uses an independent document
+PASS S086 Read-only compression preview reports sizes without granting edit permission
+PASS S087 Preparing compression preview leaves source bytes unchanged
+PASS S088 Changing document clears the previous compression preview
+PASS S089 Cancelled compression cannot publish a preview
+PASS S090 Cancelled compression leaves source bytes unchanged
+OCR safety diagnostics: seconds=0.5365910530090332, reading=true, busy=false, dirty=false, error=none, lines=5
+PASS S091 Read-only scan can recognize searchable OCR without modifying intake
+PASS S092 Applying recognized OCR to the source is rejected
+PASS S093 OCR recognized before working-copy creation applies and reopens with searchable text
+PASS S094 Recognize/create-copy/apply/save OCR preserves original scan bytes
+PASS S095 Cancelled Vision request rejects without processing or publishing results
+SAFETY QA: 95 PASS / 0 FAIL
+Evidence: /tmp/viopdf-safety.1jUphw/safety-fixtures
+VERIFIED SAFETY ARTIFACT: 95 PASS / 0 FAIL

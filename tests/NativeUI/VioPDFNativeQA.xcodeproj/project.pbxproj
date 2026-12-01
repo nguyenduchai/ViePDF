@@ -1,0 +1,25 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 56;
+ objects = {
+ F04100000000000000000001 = {isa = PBXBuildFile; fileRef = F04100000000000000000002; };
+ F04100000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VioPDFNativeUITests.swift; sourceTree = "<group>"; };
+ F04100000000000000000003 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VioPDFNativeQA.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+ F04100000000000000000004 = {isa = PBXGroup; children = (F04100000000000000000002,F04100000000000000000005); sourceTree = "<group>"; };
+ F04100000000000000000005 = {isa = PBXGroup; children = (F04100000000000000000003); name = Products; sourceTree = "<group>"; };
+ F04100000000000000000006 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (F04100000000000000000001); runOnlyForDeploymentPostprocessing = 0; };
+ F04100000000000000000007 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+ F04100000000000000000008 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+ F04100000000000000000009 = {isa = PBXNativeTarget; buildConfigurationList = F0410000000000000000000A; buildPhases = (F04100000000000000000006,F04100000000000000000007,F04100000000000000000008); buildRules = (); dependencies = (); name = VioPDFNativeQA; productName = VioPDFNativeQA; productReference = F04100000000000000000003; productType = "com.apple.product-type.bundle.ui-testing"; };
+ F0410000000000000000000A = {isa = XCConfigurationList; buildConfigurations = (F0410000000000000000000B,F0410000000000000000000C); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
+ F0410000000000000000000B = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Manual; CODE_SIGN_IDENTITY = "-"; ENABLE_HARDENED_RUNTIME = NO; ENABLE_TESTING_SEARCH_PATHS = YES; GENERATE_INFOPLIST_FILE = YES; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)","@executable_path/../Frameworks","@loader_path/../Frameworks"); MACOSX_DEPLOYMENT_TARGET = 14.0; PRODUCT_BUNDLE_IDENTIFIER = com.local.viopdf.nativeqa; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = macosx; SWIFT_VERSION = 6.0; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+ F0410000000000000000000C = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Manual; CODE_SIGN_IDENTITY = "-"; ENABLE_HARDENED_RUNTIME = NO; ENABLE_TESTING_SEARCH_PATHS = YES; GENERATE_INFOPLIST_FILE = YES; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)","@executable_path/../Frameworks","@loader_path/../Frameworks"); MACOSX_DEPLOYMENT_TARGET = 14.0; PRODUCT_BUNDLE_IDENTIFIER = com.local.viopdf.nativeqa; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = macosx; SWIFT_VERSION = 6.0; }; name = Release; };
+ F0410000000000000000000D = {isa = XCConfigurationList; buildConfigurations = (F0410000000000000000000E,F0410000000000000000000F); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
+ F0410000000000000000000E = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 14.0; SWIFT_VERSION = 6.0; }; name = Debug; };
+ F0410000000000000000000F = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 14.0; SWIFT_VERSION = 6.0; }; name = Release; };
+ F04100000000000000000010 = {isa = PBXProject; attributes = {LastUpgradeCheck = 2700; TargetAttributes = {F04100000000000000000009 = {CreatedOnToolsVersion = 27.0; }; }; }; buildConfigurationList = F0410000000000000000000D; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en,Base); mainGroup = F04100000000000000000004; productRefGroup = F04100000000000000000005; projectDirPath = ""; projectRoot = ""; targets = (F04100000000000000000009); };
+ };
+ rootObject = F04100000000000000000010;
+}
