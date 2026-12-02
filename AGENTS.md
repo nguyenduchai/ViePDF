@@ -14,4 +14,11 @@ Theo yêu cầu trực tiếp của chủ dự án ngày 06/11/2026, sau mỗi l
 6. Ưu tiên đưa bản cũ vào Thùng rác để có thể khôi phục; không tự làm trống Thùng rác. Báo rõ đây là dọn khỏi thư mục sử dụng, không gọi dung lượng trong Thùng rác là dung lượng đĩa đã giải phóng.
 7. Xác minh lại bản giữ: phiên bản/build, chữ ký, kiểm tra phát hành, checksum gói và số bản `.app` còn lại trong các nơi build/cài đã kiểm tra. Không ghi đè hay sửa lại âm thầm gói phát hành đã chốt.
 
+## Tự động đẩy lên GitHub và chốt build
+
+Theo yêu cầu của chủ dự án ngày 02/12/2026:
+
+- **Mọi thay đổi tự lên GitHub (nhánh `main`).** Sau mỗi thay đổi, commit với thông điệp mô tả rõ; hook `post-commit` gọi `scripts/auto-push.sh --push-only` để đẩy ngay. Stop hook của Claude Code (trong `.claude/settings.local.json`) chạy `scripts/auto-push.sh --hook` cuối mỗi lượt để commit phần còn sót (“Auto-save: …”) và đẩy. Không bao giờ đẩy nhánh `local-history`; script bỏ qua khi đang merge/rebase hoặc có tệp > 95 MB.
+- **Chốt build = `scripts/release.sh`.** Một lệnh: tăng số build nếu số hiện tại đã phát hành, build/ký/kiểm 14 cổng/DMG, cài `/Applications/ViePDF.app` có đường lui và thử mở–thoát, ZIP mã nguồn + SHA-256, commit + push, tạo GitHub Release kèm DMG ký ad-hoc, rồi đưa app cũ, gói `dist/` cũ và cache build vào Thùng rác. `DRY_RUN=1` để xem trước. Viết `docs/THAY_DOI_BUILD_NN.md` trước khi chạy để làm mục “Có gì mới”; không có thì lấy từ tiêu đề commit. Script dừng nếu ViePDF đang chạy (không buộc thoát). GitHub Release cũ mặc định được giữ; `PRUNE_OLD_RELEASES=1` để xóa.
+
 Quy tắc giữ một bản chính thức này thay cho việc giữ nhiều bản dự phòng lâu dài trong các hướng dẫn phát hành cũ. Chỉ giữ thêm phiên bản khi chủ dự án yêu cầu rõ.

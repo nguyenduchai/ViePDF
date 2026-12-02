@@ -26,7 +26,7 @@ Bản hiện tại: **ViePDF 1.0 (58)**, cài ngày 01/12/2026 tại `/Applicati
 8. **Tài liệu:** `docs/THAY_DOI_BUILD_NN.md`, `docs/BAO_CAO_QA_BUILD_NN.md`, bằng chứng trong `docs/evidence/buildNN/`, thêm một dòng vào bảng lịch sử bên dưới.
 9. **Dọn:** khi bản mới chạy đúng, chuyển bản cũ, gói cũ, bản thử và cache build vào Thùng rác (không tự làm trống). `dist/` chỉ còn DMG, ZIP mã nguồn và SHA-256 của bản hiện tại.
 
-`scripts/package.sh` gộp bước 3–5 trong một lệnh.
+`scripts/package.sh` gộp bước 3–5 trong một lệnh. **`scripts/release.sh` gộp bước 1 và 3–9 cùng phần phát hành GitHub** (bước 2 qua `RUN_TESTS=1`, tài liệu bước 8 vẫn viết tay trước khi chạy); xem trước bằng `DRY_RUN=1 scripts/release.sh`.
 
 ## Phát hành trên GitHub
 
